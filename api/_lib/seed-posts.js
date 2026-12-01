@@ -1789,6 +1789,103 @@ Bản thân DOMS không làm bạn giảm mỡ chậm hơn. Điều làm chậm 
 
 Nếu bạn muốn có **giáo án tập gym và thực đơn riêng** với mức tạ, số hiệp tăng dần phù hợp thể trạng để tập đều mà không quá sức, hãy để Coach Tuấn Đạt khám cơ thể và **theo sát bạn mỗi ngày qua Zalo** nhé!`,
   },
+  {
+    slug: "1-cu-khoai-lang-bao-nhieu-calo-an-khoai-lang-co-giam-can-khong",
+    category: "dinh-duong",
+    image: "/images/bai-viet/1-cu-khoai-lang-bao-nhieu-calo-an-khoai-lang-co-giam-can-khong.jpg",
+    publishedAt: "2026-12-01T03:30:00.000Z",
+    title: "1 Củ Khoai Lang Bao Nhiêu Calo? Ăn Khoai Lang Có Giảm Cân Không?",
+    excerpt: "1 củ khoai lang bao nhiêu calo khi luộc, nướng, chiên? Bảng calo khoai lang ước tính, so sánh với cơm trắng và cách ăn khoai lang giảm cân, giảm mỡ đúng cách mà vẫn no lâu.",
+    content: `**1 củ khoai lang bao nhiêu calo** là câu hỏi rất nhiều bạn đang giảm cân, giảm mỡ đặt ra, vì khoai lang rẻ, dễ mua, ăn ngon và thường được xem là "món ăn kiêng quốc dân". Thế nhưng không ít người ăn khoai lang thay cơm mà cân vẫn đứng yên, thậm chí tăng lên. Bài viết này giúp bạn nắm rõ lượng calo trong khoai lang theo từng cách chế biến, so sánh với cơm trắng và cách ăn khoai lang để giảm cân hiệu quả, bền vững.
+
+## 1 củ khoai lang bao nhiêu calo?
+
+Lượng calo phụ thuộc vào **kích thước củ** và **cách chế biến**. Theo các bảng thành phần dinh dưỡng phổ biến, **100 g khoai lang luộc (bỏ vỏ) cung cấp khoảng 76–86 kcal** (mức ước tính). Một củ khoai lang cỡ vừa ở chợ Việt thường nặng khoảng 150–200 g phần ăn được, tức là:
+
+- **Củ nhỏ (~100 g)**: khoảng 80–90 kcal
+- **Củ vừa (~150 g)**: khoảng 120–135 kcal
+- **Củ to (~200–250 g)**: khoảng 160–220 kcal
+
+Như vậy, một củ khoai lang vừa luộc có lượng calo xấp xỉ **nửa bát đến 2/3 bát cơm trắng**. Đây là con số khá "dễ chịu" cho người đang kiểm soát năng lượng nạp vào.
+
+## Thành phần dinh dưỡng trong 100 g khoai lang
+
+Khoai lang không chỉ có tinh bột. Trong khoảng 100 g khoai lang luộc có (giá trị ước tính):
+
+- **Tinh bột (carb)**: khoảng 17–20 g
+- **Chất xơ**: khoảng 2,5–3 g
+- **Đạm (protein)**: khoảng 1,4–1,6 g
+- **Chất béo**: gần như không đáng kể (dưới 0,2 g)
+- **Vitamin và khoáng chất**: khoai lang ruột cam, ruột vàng rất giàu beta-caroten (tiền vitamin A); ngoài ra còn có kali, vitamin C, vitamin B6. Khoai lang tím chứa nhiều anthocyanin – nhóm chất chống oxy hóa tạo màu tím.
+
+Điểm cần lưu ý: khoai lang **rất ít đạm**. Nếu bạn chỉ ăn khoai lang mà bỏ qua thịt, cá, trứng, đậu phụ thì dễ thiếu đạm, mất cơ và chóng đói.
+
+## Bảng calo khoai lang theo cách chế biến
+
+Cùng một củ khoai, cách nấu khác nhau sẽ cho lượng calo rất khác nhau (tính trên 100 g, ước tính):
+
+1. **Khoai lang luộc / hấp**: khoảng 76–86 kcal – lựa chọn tốt nhất khi giảm cân.
+2. **Khoai lang nướng**: khoảng 90–100 kcal – do mất nước nên đậm đặc hơn, ngọt hơn.
+3. **Khoai lang chiên, khoai lang lắc**: khoảng 250–320 kcal – vì thấm nhiều dầu, có thể thêm bơ, đường, phô mai.
+4. **Khoai lang sấy, khoai lang mật dẻo**: khoảng 300–350 kcal – đã mất gần hết nước, thường có thêm đường.
+5. **Chè khoai lang, bánh khoai**: tùy công thức, thường cao vì có đường, nước cốt dừa, bột.
+
+Nhìn bảng trên, bạn sẽ hiểu vì sao "ăn khoai lang mà không giảm cân": vấn đề thường nằm ở **cách chế biến và lượng ăn**, không phải ở bản thân củ khoai.
+
+## Ăn khoai lang có giảm cân không?
+
+Câu trả lời ngắn gọn: **khoai lang có thể hỗ trợ giảm cân, nhưng không tự làm bạn giảm cân**. Cân nặng giảm khi tổng năng lượng nạp vào trong ngày thấp hơn năng lượng cơ thể tiêu hao (thâm hụt calo). Khoai lang giúp việc này dễ dàng hơn nhờ:
+
+- **Mật độ năng lượng thấp**: cùng một lượng calo, bạn được ăn khối lượng thức ăn nhiều hơn so với cơm trắng hay bánh mì.
+- **Có chất xơ**: giúp no lâu hơn, hạn chế ăn vặt giữa các bữa.
+- **Ít chất béo, không cần nêm nhiều**: luộc hay hấp là ăn được ngay.
+
+Ngược lại, nếu bạn ăn 3–4 củ khoai lang một lúc, ăn khoai lang chiên, hoặc vẫn ăn đủ cơm rồi "ăn thêm" khoai lang, thì tổng calo vẫn tăng và bạn khó giảm mỡ.
+
+## So sánh khoai lang và cơm trắng khi giảm cân
+
+**100 g cơm trắng** chứa khoảng **130 kcal** (ước tính), trong khi **100 g khoai lang luộc** khoảng **76–86 kcal**. Khoai lang cũng nhiều chất xơ và vitamin hơn. Tuy vậy, không có nghĩa là bạn phải bỏ hẳn cơm:
+
+- Có thể **thay 1/2 lượng cơm bằng khoai lang** ở 1–2 bữa mỗi ngày.
+- Nếu thích cơm, vẫn có thể ăn cơm với lượng vừa phải, kết hợp nhiều rau và đủ đạm.
+- Điều quan trọng là **tổng lượng tinh bột cả ngày** phù hợp với mục tiêu và mức vận động của bạn.
+
+Một thực đơn bền vững là thực đơn bạn duy trì được lâu dài, chứ không phải thực đơn "cắt sạch cơm" chỉ được vài tuần.
+
+## Cách ăn khoai lang giảm cân, giảm mỡ đúng cách
+
+1. **Ưu tiên luộc hoặc hấp**, để nguyên vỏ (rửa sạch) nếu được để giữ thêm chất xơ.
+2. **Kiểm soát khẩu phần**: mỗi bữa khoảng 1 củ vừa (100–200 g tùy cân nặng và mức vận động).
+3. **Luôn ăn kèm đạm và rau**: ví dụ 1 củ khoai lang + 2 quả trứng luộc + rau luộc; hoặc khoai lang + ức gà/cá + canh rau.
+4. **Ăn trước hoặc sau buổi tập 1–2 tiếng**: tinh bột từ khoai giúp có năng lượng tập và phục hồi.
+5. **Hạn chế khoai chiên, khoai sấy, khoai mật** khi đang giảm mỡ – coi đó là món thỉnh thoảng thưởng.
+6. **Đừng chỉ ăn khoai lang cả ngày**: chế độ "chỉ ăn khoai" thiếu đạm, thiếu chất béo tốt, dễ mệt, mất cơ và dễ ăn bù sau đó.
+
+Gợi ý một bữa sáng đơn giản: **1 củ khoai lang luộc vừa + 2 quả trứng luộc + 1 ly sữa không đường** – no lâu, dễ chuẩn bị, khoảng 350–400 kcal (ước tính).
+
+## Câu hỏi thường gặp về khoai lang và giảm cân
+
+**Ăn khoai lang buổi tối có béo không?**
+Ăn khoai lang buổi tối không tự làm bạn béo. Quan trọng là tổng calo trong ngày. Nếu bữa tối có 1 củ khoai vừa kèm đạm và rau, vẫn phù hợp với người giảm cân. Chỉ nên tránh ăn quá no sát giờ ngủ.
+
+**Ăn khoai lang mỗi ngày có tốt không?**
+Với người khỏe mạnh, ăn khoai lang mỗi ngày với lượng vừa phải là bình thường. Tuy nhiên nên thay đổi nguồn tinh bột (cơm, gạo lứt, yến mạch, khoai, ngô) để đa dạng dưỡng chất.
+
+**Khoai lang tím hay khoai lang vàng giảm cân tốt hơn?**
+Lượng calo của các loại khoai lang khá tương đương. Bạn có thể chọn loại mình thích; khoai tím có nhiều anthocyanin, khoai ruột cam nhiều beta-caroten.
+
+**Người tiểu đường có ăn khoai lang được không?**
+Khoai lang vẫn là thực phẩm giàu tinh bột và có thể làm tăng đường huyết, nhất là khi nướng hoặc ăn nhiều. Người bị tiểu đường, đang mang thai hoặc có bệnh lý nên hỏi ý kiến bác sĩ hoặc chuyên gia dinh dưỡng về khẩu phần phù hợp.
+
+**Ăn khoai lang có bị đầy bụng không?**
+Một số người ăn nhiều khoai lang dễ đầy hơi. Hãy ăn lượng vừa phải, nhai kỹ, uống đủ nước và tăng dần lượng ăn để hệ tiêu hóa làm quen.
+
+## Kết luận
+
+Tóm lại, **1 củ khoai lang bao nhiêu calo** phụ thuộc vào kích thước và cách chế biến: củ vừa luộc khoảng 120–135 kcal, nhưng khoai chiên hay khoai sấy có thể cao gấp 3–4 lần. Khoai lang là lựa chọn tinh bột tốt cho người giảm cân, giảm mỡ khi được **luộc/hấp, ăn đúng khẩu phần và kết hợp đủ đạm, rau**. Giảm cân bền vững đến từ tổng calo hợp lý, tập luyện đều đặn và ngủ đủ, không đến từ một "thực phẩm thần kỳ" nào.
+
+Nếu bạn muốn có **thực đơn và giáo án riêng** tính đúng lượng khoai, cơm, đạm phù hợp với cơ thể mình, hãy để Coach Tuấn Đạt khám cơ thể và **theo sát bạn mỗi ngày qua Zalo** nhé!`,
+  },
 ].map((p, i) => ({
   id: `seed-${i + 1}`,
   seed: true,
