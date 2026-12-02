@@ -1886,6 +1886,131 @@ Tóm lại, **1 củ khoai lang bao nhiêu calo** phụ thuộc vào kích thư�
 
 Nếu bạn muốn có **thực đơn và giáo án riêng** tính đúng lượng khoai, cơm, đạm phù hợp với cơ thể mình, hãy để Coach Tuấn Đạt khám cơ thể và **theo sát bạn mỗi ngày qua Zalo** nhé!`,
   },
+  {
+    slug: "thuc-don-1500-calo-giam-can-com-nha",
+    category: "thuc-don",
+    image: "/images/bai-viet/thuc-don-1500-calo-giam-can-com-nha.jpg",
+    publishedAt: "2026-12-02T03:30:00.000Z",
+    title: "Thực Đơn 1500 Calo Giảm Cân Bằng Cơm Nhà: Mẫu 3 Ngày Dễ Làm, No Lâu",
+    excerpt: "Thực đơn 1500 calo giảm cân bằng món cơm nhà Việt: ai nên ăn mức 1500 kcal, cách chia bữa, 3 ngày thực đơn mẫu có calo ước tính và mẹo nấu để giảm mỡ mà không bị đói.",
+    content: `**Thực đơn 1500 calo giảm cân** là một trong những mức ăn được nhiều người tìm kiếm nhất, vì con số này vừa đủ để tạo thâm hụt năng lượng cho nhiều người, lại không quá khắt khe như các chế độ 800–1000 kcal. Điều quan trọng là 1500 calo phải được chia hợp lý: đủ đạm để giữ cơ, đủ rau để no lâu và vẫn có cơm để bạn ăn được lâu dài. Bài viết này hướng dẫn bạn tự lên thực đơn 1500 calo bằng những món cơm nhà quen thuộc, kèm 3 ngày mẫu để áp dụng ngay.
+
+## Thực đơn 1500 calo có phù hợp với bạn không?
+
+Mức 1500 kcal không phải "chuẩn chung" cho tất cả mọi người. Nhu cầu năng lượng phụ thuộc vào giới tính, cân nặng, chiều cao, tuổi và mức độ vận động. Một cách hình dung đơn giản (mức ước tính):
+
+- **Nữ văn phòng, ít vận động, cân nặng khoảng 50–65 kg**: nhu cầu duy trì thường quanh 1700–2000 kcal, nên ăn 1500 kcal tạo thâm hụt vừa phải.
+- **Nữ có tập luyện 3–4 buổi/tuần**: 1500 kcal vẫn dùng được, nhưng nên ưu tiên đạm và theo dõi sức tập.
+- **Nam giới hoặc người cân nặng lớn, vận động nhiều**: 1500 kcal thường là **quá thấp**, dễ mệt, mất cơ. Mức khoảng 1800–2200 kcal sẽ hợp lý hơn.
+
+Nguyên tắc chung: thâm hụt khoảng **300–500 kcal/ngày** so với nhu cầu duy trì giúp giảm cân từ từ, thường quanh 0,3–0,5 kg mỗi tuần. Giảm nhanh hơn không có nghĩa là tốt hơn, vì dễ mất cơ và dễ tăng cân lại.
+
+**Lưu ý:** người có bệnh lý (tiểu đường, bệnh thận, dạ dày...), phụ nữ mang thai hoặc đang cho con bú không nên tự cắt calo, hãy hỏi ý kiến bác sĩ trước.
+
+## Cách chia 1500 calo trong ngày
+
+Với 1500 kcal, bạn có thể chia thành 3 bữa chính và 1 bữa phụ:
+
+1. **Bữa sáng**: khoảng 350–400 kcal
+2. **Bữa trưa**: khoảng 450–500 kcal
+3. **Bữa phụ chiều**: khoảng 150–200 kcal
+4. **Bữa tối**: khoảng 350–400 kcal
+
+Về tỷ lệ dinh dưỡng, một gợi ý dễ áp dụng:
+
+- **Đạm (protein)**: khoảng 90–110 g/ngày, tương đương 1,4–1,8 g/kg cân nặng với người 60 kg. Đạm giúp no lâu và giữ cơ khi ăn thâm hụt.
+- **Tinh bột (carb)**: khoảng 140–170 g/ngày, lấy chủ yếu từ cơm, khoai, yến mạch, bánh mì, trái cây.
+- **Chất béo**: khoảng 40–50 g/ngày, bao gồm cả dầu ăn khi nấu.
+
+Đừng quá lo lắng phải đúng từng gram. Chỉ cần mỗi bữa chính có **1 phần đạm bằng lòng bàn tay, 1 nắm tay tinh bột và 2 nắm rau** là bạn đã đi đúng hướng.
+
+## Bảng calo các món cơm nhà thường dùng
+
+Để tự xây thực đơn 1500 calo, bạn cần nắm mức calo ước tính của những món quen thuộc:
+
+- **1 bát cơm trắng vừa (khoảng 150 g)**: khoảng 190–200 kcal
+- **1 quả trứng gà luộc**: khoảng 70–80 kcal
+- **100 g ức gà bỏ da (chín)**: khoảng 160–165 kcal
+- **100 g thịt lợn nạc thăn (chín)**: khoảng 140–150 kcal
+- **100 g cá rô phi, cá basa hấp/luộc**: khoảng 100–130 kcal
+- **100 g đậu phụ trắng**: khoảng 75–80 kcal (đậu rán sẽ cao hơn nhiều)
+- **1 đĩa rau luộc (khoảng 200 g)**: khoảng 30–50 kcal
+- **1 bát canh rau nấu tôm/thịt bằm ít**: khoảng 40–80 kcal
+- **1 thìa canh dầu ăn (khoảng 13 g)**: khoảng 115–120 kcal
+- **1 hộp sữa chua không đường**: khoảng 60–70 kcal
+
+Bạn có thể thấy, **dầu mỡ khi nấu** là phần calo "ẩn" lớn nhất. Một món xào nhiều dầu có thể nặng thêm 100–200 kcal mà bạn không để ý.
+
+## Thực đơn 1500 calo giảm cân mẫu 3 ngày
+
+Dưới đây là 3 ngày thực đơn mẫu bằng món cơm nhà. Lượng calo là **mức ước tính**, đã tính cả lượng dầu nấu vừa phải.
+
+### Ngày 1 (khoảng 1450–1500 kcal)
+
+- **Sáng**: 2 quả trứng luộc, nửa ổ bánh mì, vài lát dưa leo, 1 ly sữa tươi không đường 200 ml (khoảng 380 kcal).
+- **Trưa**: 1 bát cơm, 120 g ức gà áp chảo ít dầu, đĩa rau muống luộc, bát canh bí xanh (khoảng 480 kcal).
+- **Bữa phụ**: 1 quả chuối vừa và 1 hộp sữa chua không đường (khoảng 170 kcal).
+- **Tối**: 2/3 bát cơm, 150 g cá rô phi hấp gừng, rau cải luộc, canh rau ngót (khoảng 420 kcal).
+
+### Ngày 2 (khoảng 1450–1500 kcal)
+
+- **Sáng**: 40 g yến mạch nấu với 200 ml sữa tươi không đường, 1 quả trứng luộc (khoảng 370 kcal).
+- **Trưa**: 1 bát cơm, 120 g thịt nạc rim ít đường, đậu cove luộc, canh cải nấu tôm (khoảng 500 kcal).
+- **Bữa phụ**: 1 quả táo và 1 nắm nhỏ lạc rang (khoảng 15 g) (khoảng 170 kcal).
+- **Tối**: 1 củ khoai lang vừa luộc, 150 g đậu phụ sốt cà chua ít dầu, đĩa rau luộc (khoảng 400 kcal).
+
+### Ngày 3 (khoảng 1450–1500 kcal)
+
+- **Sáng**: 1 bát phở gà nhỏ, xin ít bánh, nhiều rau, bỏ bớt nước béo (khoảng 380–400 kcal).
+- **Trưa**: 1 bát cơm, 150 g cá basa kho tộ ít dầu, bắp cải luộc, canh chua (khoảng 470 kcal).
+- **Bữa phụ**: 1 hộp sữa chua không đường, 1 miếng dưa hấu hoặc ổi (khoảng 130 kcal).
+- **Tối**: 2/3 bát cơm, 2 quả trứng hấp thịt bằm (khoảng 100 g hỗn hợp), su su luộc, canh mồng tơi (khoảng 450 kcal).
+
+Bạn có thể xoay vòng 3 ngày này trong tuần, hoặc thay món đạm cùng nhóm (gà ↔ cá ↔ thịt nạc ↔ đậu phụ ↔ trứng) để đỡ ngán.
+
+## Mẹo nấu để thực đơn 1500 calo không bị đói
+
+Ăn 1500 calo mà luôn đói thì rất khó duy trì. Một vài mẹo giúp bạn no lâu hơn:
+
+- **Ưu tiên luộc, hấp, kho, nấu canh**, hạn chế chiên rán. Khi xào, đong dầu bằng thìa thay vì đổ trực tiếp từ chai.
+- **Ăn rau trước, đạm sau, cơm cuối**: rau nhiều nước và chất xơ giúp dạ dày đầy nhanh hơn.
+- **Bữa nào cũng có đạm**: trứng, cá, thịt nạc, đậu phụ, sữa chua. Đạm giúp no lâu hơn tinh bột và chất béo.
+- **Uống đủ nước**, khoảng 1,5–2 lít/ngày tùy cơ thể và mức vận động.
+- **Hạn chế đồ uống có đường**: 1 ly trà sữa có thể chiếm 300–500 kcal, gần bằng cả một bữa chính.
+- **Ngủ đủ 7–8 tiếng**: thiếu ngủ khiến bạn thèm ăn ngọt và khó kiểm soát khẩu phần.
+
+## Câu hỏi thường gặp về thực đơn 1500 calo
+
+### Ăn 1500 calo mỗi ngày giảm được bao nhiêu kg?
+
+Không có con số cố định cho mọi người. Nếu nhu cầu duy trì của bạn khoảng 1900–2000 kcal, ăn 1500 kcal đều đặn thường giúp giảm khoảng **0,3–0,5 kg mỗi tuần** (ước tính). Tuần đầu cân có thể xuống nhanh hơn do giảm nước, sau đó sẽ chậm lại, đó là điều bình thường.
+
+### Có cần bỏ cơm khi ăn 1500 calo không?
+
+Không cần. Cơm là nguồn tinh bột rẻ, dễ ăn và hợp khẩu vị người Việt. Điều cần làm là **kiểm soát khẩu phần**, khoảng 2/3 đến 1 bát mỗi bữa chính, thay vì bỏ hẳn rồi ăn bù bằng bánh kẹo.
+
+### Đang tập gym có ăn 1500 calo được không?
+
+Được với nhiều bạn nữ, nhưng cần ăn đủ đạm và theo dõi sức tập. Nếu bạn thấy mệt kéo dài, tạ giảm nhanh, mất ngủ hoặc chóng mặt, đó là dấu hiệu mức ăn đang quá thấp so với cơ thể, nên tăng thêm 100–200 kcal.
+
+### Có cần đếm calo chính xác từng món không?
+
+Giai đoạn đầu, cân thức ăn và ghi lại trong 1–2 tuần giúp bạn "quen mắt" với khẩu phần. Sau đó bạn có thể ước lượng bằng bàn tay và bát cơm, không cần cân mãi.
+
+## Những sai lầm khi áp dụng thực đơn 1500 calo
+
+1. **Cắt quá nhiều đạm** để "dành calo" cho đồ ngọt, khiến mất cơ và chóng đói.
+2. **Ăn ít trong tuần rồi ăn bù cuối tuần**, làm tổng calo cả tuần không còn thâm hụt.
+3. **Quên tính dầu ăn, nước chấm, đồ uống**, khiến thực tế ăn nhiều hơn 1500 kcal.
+4. **Không tập luyện**, chỉ ăn kiêng. Kết hợp tập tạ hoặc bài tập tại nhà giúp giữ cơ, giúp dáng săn chắc hơn.
+5. **Kỳ vọng giảm quá nhanh**, nản khi cân chững lại vài ngày. Hãy nhìn xu hướng theo tuần, kết hợp đo vòng eo.
+
+## Kết luận
+
+**Thực đơn 1500 calo giảm cân** hoàn toàn có thể làm từ những món cơm nhà quen thuộc: cơm, trứng, cá, thịt nạc, đậu phụ và thật nhiều rau. Chìa khóa nằm ở việc chia bữa hợp lý, đủ đạm, nấu ít dầu và duy trì đều đặn. Tuy vậy, 1500 kcal chỉ là con số tham khảo; mức ăn phù hợp nhất phải dựa trên cơ thể, lịch sinh hoạt và mục tiêu riêng của bạn.
+
+Nếu bạn muốn có **thực đơn và giáo án riêng** tính đúng mức calo cho cơ thể mình, hãy để Coach Tuấn Đạt khám cơ thể và **theo sát bạn mỗi ngày qua Zalo** nhé!`,
+  },
 ].map((p, i) => ({
   id: `seed-${i + 1}`,
   seed: true,
