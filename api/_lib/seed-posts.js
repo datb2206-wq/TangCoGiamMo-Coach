@@ -2332,6 +2332,135 @@ Sữa chua tự làm từ sữa tươi không đường giúp bạn chủ độn
 
 Nếu bạn muốn có **thực đơn và giáo án tập riêng** phù hợp với cơ thể, khẩu vị và lịch sinh hoạt của mình, hãy để Coach Tuấn Đạt khám cơ thể và **theo sát bạn mỗi ngày qua Zalo** nhé.`,
   },
+  {
+    slug: "thuc-don-eat-clean-giam-can-7-ngay-mon-viet",
+    category: "thuc-don",
+    image: "/images/bai-viet/thuc-don-eat-clean-giam-can-7-ngay-mon-viet.jpg",
+    publishedAt: "2026-12-08T03:30:00.000Z",
+    title: "Thực Đơn Eat Clean Giảm Cân 7 Ngày Với Món Việt Dễ Nấu Tại Nhà",
+    excerpt: "Thực đơn eat clean giảm cân 7 ngày bằng món Việt quen thuộc, dễ nấu, rẻ: nguyên tắc ăn sạch, gợi ý từng bữa, calo ước tính và lỗi hay gặp khi mới eat clean.",
+    content: `**Thực đơn eat clean giảm cân** không cần salad nhập khẩu hay hạt chia đắt tiền. Với cơm gạo lứt, cá, thịt nạc, trứng, đậu phụ và rau củ ngoài chợ, bạn hoàn toàn có thể ăn sạch, đủ chất mà vẫn hợp khẩu vị người Việt. Bài viết này giải thích eat clean là gì, nguyên tắc cốt lõi và gợi ý **thực đơn eat clean 7 ngày** dễ nấu tại nhà.
+
+## Eat clean là gì? Có giúp giảm cân không?
+
+**Eat clean** (ăn sạch) là cách ăn ưu tiên thực phẩm **ít qua chế biến**, nấu đơn giản, hạn chế đường, dầu mỡ chiên rán và đồ ăn sẵn. Bản thân eat clean không phải một "chế độ ăn kiêng thần kỳ".
+
+Bạn giảm cân được khi **tổng năng lượng nạp vào thấp hơn năng lượng tiêu hao** trong một thời gian. Eat clean giúp việc này dễ hơn vì:
+
+- Thực phẩm tươi thường ít calo hơn đồ chiên, đồ ngọt cùng khối lượng
+- Nhiều rau, đạm nạc giúp **no lâu**, ít thèm vặt
+- Bạn tự nấu nên kiểm soát được lượng dầu, đường, nước sốt
+
+Lưu ý: ăn "sạch" nhưng ăn quá nhiều (ví dụ 3 chén cơm gạo lứt, nửa hũ bơ đậu phộng) thì vẫn có thể tăng cân.
+
+## Nguyên tắc xây dựng thực đơn eat clean giảm cân
+
+Trước khi xem thực đơn, hãy nắm 6 nguyên tắc đơn giản sau:
+
+1. **Mỗi bữa có đạm**: khoảng 1 lòng bàn tay thịt nạc, cá, tôm, trứng hoặc đậu phụ.
+2. **Rau chiếm nửa đĩa**: rau luộc, xào ít dầu, canh rau.
+3. **Tinh bột vừa phải**: khoảng 1 chén nhỏ cơm (ưu tiên gạo lứt hoặc trộn gạo trắng), khoai lang, yến mạch.
+4. **Chất béo tốt, lượng ít**: dầu ô liu, dầu đậu nành, lạc, vừng, bơ, cá béo.
+5. **Hạn chế đồ ngọt và đồ uống có đường**: trà sữa, nước ngọt, bánh kẹo.
+6. **Ưu tiên luộc, hấp, kho nhạt, áp chảo** thay cho chiên ngập dầu.
+
+Ngoài ra, uống đủ nước (thường khoảng 1,5–2,5 lít/ngày tùy cân nặng và mức vận động) và ngủ đủ giấc cũng quan trọng không kém.
+
+## Thực phẩm nên có trong thực đơn eat clean kiểu Việt
+
+Bạn có thể đi chợ theo danh sách này:
+
+- **Đạm**: ức gà, thịt heo nạc thăn, thịt bò nạc, cá basa, cá thu, cá nục, tôm, trứng gà, đậu phụ
+- **Tinh bột**: gạo lứt, gạo trắng, khoai lang, khoai tây, ngô, yến mạch, bún/phở (ăn lượng vừa)
+- **Rau củ**: rau muống, cải ngọt, cải thìa, bông cải, bí xanh, bí đỏ, cà chua, dưa leo, mướp
+- **Trái cây**: chuối, ổi, táo, cam, bưởi, thanh long
+- **Chất béo tốt**: lạc rang (một nắm nhỏ), vừng, dầu ô liu, quả bơ
+
+Mức calo **ước tính** tham khảo: 100g ức gà chín khoảng 160–165 kcal, 1 quả trứng gà khoảng 70–80 kcal, 1 chén nhỏ cơm gạo lứt khoảng 150–180 kcal, 100g đậu phụ khoảng 75–80 kcal, 1 củ khoai lang vừa (khoảng 150g) khoảng 130 kcal.
+
+## Thực đơn eat clean 7 ngày với món Việt dễ nấu
+
+Thực đơn dưới đây dành cho người trưởng thành vận động nhẹ đến vừa, tổng năng lượng **ước tính khoảng 1.400–1.700 kcal/ngày** tùy khẩu phần. Nam giới hoặc người tập nặng có thể tăng thêm cơm và đạm.
+
+**Ngày 1**
+
+- Sáng: yến mạch nấu sữa tươi không đường + 1 quả chuối
+- Trưa: 1 chén cơm gạo lứt, ức gà luộc xé, rau muống luộc
+- Tối: cá basa hấp gừng, canh bí xanh, nửa chén cơm
+
+**Ngày 2**
+
+- Sáng: 2 quả trứng luộc + 1 củ khoai lang
+- Trưa: cơm gạo lứt, thịt bò xào bông cải ít dầu, canh cải
+- Tối: đậu phụ sốt cà chua, rau cải luộc, nửa chén cơm
+
+**Ngày 3**
+
+- Sáng: bánh mì nguyên cám + trứng ốp la ít dầu + dưa leo
+- Trưa: cơm, cá thu kho nhạt, canh mướp
+- Tối: salad ức gà, dưa leo, cà chua, rưới dầu ô liu và chanh
+
+**Ngày 4**
+
+- Sáng: 1 hộp sữa chua không đường + yến mạch + vài miếng thanh long
+- Trưa: cơm gạo lứt, thịt heo nạc rim nhạt, bí đỏ luộc
+- Tối: tôm hấp, canh rau ngót, nửa chén cơm
+
+**Ngày 5**
+
+- Sáng: 1 tô phở bò nhỏ, ít bánh, nhiều rau, không ăn mỡ nước béo
+- Trưa: cơm, ức gà áp chảo, cải thìa xào tỏi
+- Tối: trứng hấp thịt nạc, canh bầu, rau luộc
+
+**Ngày 6**
+
+- Sáng: khoai lang + 1 ly sữa đậu nành không đường
+- Trưa: cơm gạo lứt, cá nục hấp, rau muống xào ít dầu
+- Tối: đậu phụ luộc chấm nước mắm tỏi ớt, canh chua cá, nửa chén cơm
+
+**Ngày 7**
+
+- Sáng: bún bò hoặc bún cá (nửa phần bún, thêm rau)
+- Trưa: cơm, thịt bò luộc, rau cải luộc, 1 quả ổi
+- Tối: súp gà nấu rau củ (cà rốt, khoai tây, bắp)
+
+Bữa phụ (nếu đói): 1 quả trái cây, 1 hộp sữa chua không đường hoặc một nắm nhỏ lạc rang.
+
+## Những lỗi hay gặp khi mới ăn eat clean
+
+1. **Cắt hẳn tinh bột**: dễ mệt, thèm ăn, tập kém. Nên giảm lượng chứ không bỏ hẳn.
+2. **Ăn quá ít**: dưới mức cơ thể cần quá nhiều dễ mất cơ, rụng tóc, khó duy trì.
+3. **Lạm dụng đồ "healthy"**: granola, bơ đậu phộng, hạt dinh dưỡng rất giàu calo.
+4. **Nước chấm, nước sốt**: nước mắm đường, sốt mayonnaise có thể "cộng" thêm nhiều calo.
+5. **Không tập luyện**: chỉ ăn kiêng mà không tập sức mạnh thì dễ giảm cả cơ, dáng không săn chắc.
+
+## Câu hỏi thường gặp về thực đơn eat clean
+
+### Eat clean bao lâu thì giảm cân?
+
+Tùy cơ thể và mức thâm hụt calo. Mức giảm an toàn thường được khuyến nghị khoảng **0,5–1kg/tuần**. Nếu giảm quá nhanh, bạn dễ mất cơ và tăng lại.
+
+### Eat clean có được ăn cơm trắng không?
+
+Có. Gạo lứt nhiều chất xơ hơn, nhưng cơm trắng vẫn ăn được nếu bạn giữ lượng vừa phải và ăn cùng nhiều rau, đạm.
+
+### Người có bệnh có ăn theo thực đơn này được không?
+
+Nếu bạn có bệnh tiểu đường, bệnh thận, dạ dày, đang mang thai hoặc cho con bú, hãy **hỏi bác sĩ hoặc chuyên gia dinh dưỡng** trước khi thay đổi chế độ ăn.
+
+## Mẹo duy trì eat clean lâu dài
+
+- **Nấu sẵn đạm** cho 2–3 ngày (luộc gà, kho cá) để bận vẫn có đồ ăn
+- Mang cơm đi làm thay vì gọi đồ ăn nhanh
+- Cho phép mình **1–2 bữa thoải mái mỗi tuần**, ăn có kiểm soát
+- Theo dõi cân nặng và vòng eo mỗi tuần, không cân mỗi ngày rồi lo lắng
+
+## Kết luận
+
+**Thực đơn eat clean giảm cân** hiệu quả nhất là thực đơn bạn duy trì được: món Việt quen thuộc, nấu đơn giản, mỗi bữa đủ đạm, nhiều rau và tinh bột vừa phải. Kết hợp với tập luyện đều đặn và ngủ đủ, bạn sẽ thấy cơ thể thay đổi dần một cách bền vững.
+
+Mỗi người có cân nặng, lịch làm việc và khẩu vị khác nhau, nên khẩu phần trên chỉ mang tính tham khảo. Nếu bạn muốn có **thực đơn và giáo án tập riêng** cho cơ thể mình, hãy để Coach Tuấn Đạt khám cơ thể và **theo sát bạn mỗi ngày qua Zalo** nhé.`,
+  },
 ].map((p, i) => ({
   id: `seed-${i + 1}`,
   seed: true,
