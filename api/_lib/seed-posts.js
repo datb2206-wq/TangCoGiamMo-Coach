@@ -2684,6 +2684,107 @@ Vậy **tập gym có nên uống whey không**? Whey là công cụ tiện lợ
 
 Mỗi người có cân nặng, thói quen ăn uống và mục tiêu khác nhau nên lượng đạm cũng khác nhau. Nếu bạn muốn biết chính xác mình cần bao nhiêu đạm, có cần uống whey hay không và nhận **giáo án tập cùng thực đơn riêng**, hãy để Coach Tuấn Đạt khám cơ thể và **theo sát bạn mỗi ngày qua Zalo** nhé.`,
   },
+  {
+    slug: "100g-uc-ga-bao-nhieu-calo-bao-nhieu-protein",
+    category: "dinh-duong",
+    image: "/images/bai-viet/100g-uc-ga-bao-nhieu-calo-bao-nhieu-protein.jpg",
+    publishedAt: "2026-12-11T03:30:00.000Z",
+    title: "100g Ức Gà Bao Nhiêu Calo, Bao Nhiêu Protein? Cách Ăn Ức Gà Giảm Mỡ",
+    excerpt: "100g ức gà bao nhiêu calo và bao nhiêu protein? Bảng calo ức gà sống, luộc, áp chảo, chiên, cách tính khi cân sống hay chín và cách ăn ức gà để giảm mỡ, giữ cơ hiệu quả.",
+    content: `**100g ức gà bao nhiêu calo** là câu hỏi mà hầu như ai bắt đầu giảm mỡ hay tập gym cũng từng tìm. Câu trả lời ngắn gọn: **100g ức gà sống bỏ da cho khoảng 110–120 kcal và 22–23g protein**, còn khi đã chín (luộc, hấp) thì **khoảng 160–165 kcal và 30–31g protein**. Sự khác biệt này đến từ lượng nước mất đi khi nấu, và cũng là lý do nhiều người tính calo bị sai. Bài viết này giúp bạn hiểu rõ và ăn ức gà đúng cách.
+
+## 100g ức gà bao nhiêu calo, bao nhiêu protein?
+
+Ức gà là phần thịt nạc nhất của con gà, rất ít mỡ khi đã bỏ da. Dưới đây là các con số **ước tính** cho 100g ức gà bỏ da:
+
+- **Ức gà sống**: khoảng **110–120 kcal**, 22–23g protein, 1–2,5g chất béo, gần như 0g tinh bột
+- **Ức gà luộc/hấp (đã chín)**: khoảng **160–165 kcal**, 30–31g protein, khoảng 3,5g chất béo
+- **Ức gà còn da (chín)**: khoảng **195–200 kcal**, vì da gà chứa khá nhiều mỡ
+
+So với nhiều loại thịt khác, ức gà có **tỉ lệ đạm trên calo rất cao**: khoảng 75–80% năng lượng đến từ protein. Đây là lý do ức gà gần như là món "quốc dân" của người tập tạ và người đang giảm mỡ.
+
+Ngoài đạm, ức gà còn có vitamin nhóm B (B3, B6), phốt pho và selen, góp phần vào quá trình chuyển hóa năng lượng.
+
+## Vì sao ức gà chín lại nhiều calo hơn ức gà sống?
+
+Nhiều người thắc mắc: nấu chín sao lại "tăng" calo? Thực ra **tổng calo của miếng thịt không đổi** (nếu không thêm dầu mỡ). Khi luộc hay áp chảo, thịt mất khoảng 25–30% nước nên nhẹ đi. Cùng một miếng thịt, cân sống được 100g thì chín chỉ còn khoảng 70–75g.
+
+Vì vậy, khi tính calo bạn cần thống nhất một cách:
+
+1. **Cân khi sống** và dùng số liệu ức gà sống (khoảng 110–120 kcal/100g)
+2. Hoặc **cân khi chín** và dùng số liệu ức gà chín (khoảng 160–165 kcal/100g)
+
+Sai lầm thường gặp là cân thịt chín nhưng lại dùng số liệu của thịt sống, khiến lượng calo và đạm ăn vào bị tính thiếu khoảng 30%.
+
+## Bảng calo ức gà theo cách chế biến
+
+Cách nấu ảnh hưởng nhiều đến calo, chủ yếu do lượng dầu, bơ, nước sốt thêm vào. Số liệu dưới đây là **mức ước tính cho khoảng 100g ức gà chín**:
+
+- **Luộc, hấp**: khoảng 160–165 kcal
+- **Nướng không dầu, nồi chiên không dầu**: khoảng 165–175 kcal
+- **Áp chảo với 1 thìa cà phê dầu (5ml)**: khoảng 200–210 kcal
+- **Rim, kho với nước mắm, đường**: khoảng 190–230 kcal tùy lượng đường và dầu
+- **Chiên xù, chiên bột**: có thể lên tới 250–300 kcal vì bột và dầu ngấm vào
+
+Mỗi thìa canh dầu ăn (khoảng 15ml) đã cho **khoảng 120–135 kcal**, gần bằng cả 100g ức gà sống. Vì vậy khi giảm mỡ, hãy để ý lượng dầu hơn là lo lắng về bản thân miếng thịt.
+
+## Ăn ức gà có giảm cân, giảm mỡ được không?
+
+Ức gà **không tự làm bạn giảm mỡ**. Giảm mỡ chỉ xảy ra khi bạn ăn vào ít năng lượng hơn cơ thể tiêu hao trong một thời gian đủ dài. Tuy nhiên, ức gà giúp quá trình này dễ hơn nhờ:
+
+- **Nhiều đạm, ít calo**: giúp bạn đạt đủ đạm mà không vượt calo
+- **No lâu**: đạm là nhóm chất tạo cảm giác no tốt, giúp hạn chế ăn vặt
+- **Giữ cơ khi ăn thâm hụt**: đủ đạm kết hợp tập tạ giúp hạn chế mất cơ khi giảm cân
+- **Dễ mua, dễ nấu**: hợp với bữa cơm nhà Việt
+
+Mức đạm tham khảo cho người tập luyện là **khoảng 1,6–2,2g protein cho mỗi kg cân nặng mỗi ngày**. Ví dụ người 55kg cần khoảng 88–120g đạm. Một phần 150g ức gà chín đã cho khoảng 45g đạm, tức gần một nửa nhu cầu cả ngày.
+
+## Mỗi ngày nên ăn bao nhiêu ức gà?
+
+Không có con số cố định cho tất cả mọi người. Gợi ý thực tế:
+
+1. Mỗi bữa chính dùng **khoảng 100–150g ức gà sống** (bằng lòng bàn tay, dày khoảng 1–2 đốt ngón tay)
+2. Kết hợp với **các nguồn đạm khác** như trứng, cá, tôm, thịt bò nạc, đậu phụ, sữa chua không đường
+3. **Không nên chỉ ăn mỗi ức gà** mỗi ngày, vì dễ ngán, khó duy trì và thiếu đa dạng dưỡng chất
+
+Ăn đa dạng nguồn đạm giúp bạn nhận thêm omega-3 từ cá, sắt và kẽm từ thịt bò, canxi từ sữa, những thứ mà ức gà không cung cấp nhiều.
+
+## Cách chế biến ức gà không bị khô, dễ ăn
+
+Lý do lớn nhất khiến nhiều người bỏ ức gà là thịt khô, bã. Một vài mẹo đơn giản:
+
+- **Ướp trước 30 phút** với chút nước mắm, tỏi, tiêu, gừng hoặc sả để thịt đậm vị
+- **Đập dẹt hoặc lạng mỏng** để thịt chín đều, không bị khô ngoài sống trong
+- **Luộc lửa nhỏ**: khi nước sôi thì hạ lửa liu riu, đậy nắp khoảng 12–15 phút rồi tắt bếp để thịt mềm
+- **Không nấu quá lâu**: thịt chín tới (bên trong khoảng 74°C, hết màu hồng) là đủ
+- **Thái mỏng ngang thớ** trước khi ăn để thịt mềm hơn
+
+Một số món quen thuộc: ức gà luộc chấm muối tiêu chanh, gỏi gà bắp cải, ức gà áp chảo sả ớt, cháo yến mạch ức gà, ức gà xé trộn rau ăn cùng cơm gạo lứt.
+
+## Câu hỏi thường gặp về calo ức gà
+
+### Ăn ức gà buổi tối có béo không?
+
+Không. Tăng mỡ phụ thuộc vào **tổng calo cả ngày**, không phụ thuộc giờ ăn. Một bữa tối với ức gà, rau và lượng cơm vừa phải hoàn toàn phù hợp khi giảm mỡ.
+
+### Ức gà hay đùi gà tốt hơn?
+
+Ức gà ít mỡ và ít calo hơn. Đùi gà bỏ da nhiều mỡ hơn một chút (khoảng 170–180 kcal/100g chín) nhưng mềm, thơm hơn. Cả hai đều là nguồn đạm tốt, bạn có thể xen kẽ để đỡ ngán.
+
+### Ăn nhiều ức gà có hại thận không?
+
+Với người khỏe mạnh, ăn đủ đạm theo mức tham khảo ở trên được xem là an toàn. Tuy nhiên, **người có bệnh thận, gout, bệnh mạn tính hoặc đang mang thai** nên hỏi ý kiến bác sĩ trước khi tăng lượng đạm.
+
+### Ức gà luộc cần cân sống hay chín?
+
+Cách nào cũng được, miễn là bạn dùng đúng số liệu tương ứng. Cân sống thường chính xác hơn khi chuẩn bị đồ ăn cho cả tuần.
+
+## Kết luận
+
+Tóm lại, **100g ức gà bao nhiêu calo** phụ thuộc bạn cân lúc sống hay chín: khoảng 110–120 kcal khi sống và 160–165 kcal khi đã luộc chín, kèm lượng protein rất cao. Ức gà là trợ thủ tốt để giảm mỡ và giữ cơ, nhưng hiệu quả thật sự đến từ tổng calo cả ngày, lượng đạm đủ, cách chế biến ít dầu và một lịch tập đều đặn.
+
+Mỗi người có cân nặng, mức vận động và mục tiêu khác nhau nên lượng ức gà, cơm và rau mỗi bữa cũng khác nhau. Nếu bạn muốn có **thực đơn và giáo án tập riêng** phù hợp với cơ thể mình, hãy để Coach Tuấn Đạt khám cơ thể và **theo sát bạn mỗi ngày qua Zalo** nhé.`,
+  },
 ].map((p, i) => ({
   id: `seed-${i + 1}`,
   seed: true,
