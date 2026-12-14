@@ -2785,6 +2785,140 @@ Tóm lại, **100g ức gà bao nhiêu calo** phụ thuộc bạn cân lúc số
 
 Mỗi người có cân nặng, mức vận động và mục tiêu khác nhau nên lượng ức gà, cơm và rau mỗi bữa cũng khác nhau. Nếu bạn muốn có **thực đơn và giáo án tập riêng** phù hợp với cơ thể mình, hãy để Coach Tuấn Đạt khám cơ thể và **theo sát bạn mỗi ngày qua Zalo** nhé.`,
   },
+  {
+    slug: "thuc-don-giam-mo-bung-7-ngay-com-nha",
+    category: "thuc-don",
+    image: "/images/bai-viet/thuc-don-giam-mo-bung-7-ngay-com-nha.jpg",
+    publishedAt: "2026-12-14T03:30:00.000Z",
+    title: "Thực Đơn Giảm Mỡ Bụng 7 Ngày Bằng Cơm Nhà: Ăn Gì Để Bụng Gọn Hơn?",
+    excerpt: "Thực đơn giảm mỡ bụng 7 ngày bằng món cơm nhà dễ nấu, khoảng 1.400–1.600 kcal mỗi ngày: nguyên tắc ăn, thực phẩm nên ăn, nên tránh và mẹo giúp vòng eo gọn dần một cách an toàn.",
+    content: `**Thực đơn giảm mỡ bụng** là thứ rất nhiều người tìm khi thấy vòng eo to dần dù cân nặng không tăng bao nhiêu. Tin tốt là bạn không cần đồ ăn đắt tiền hay nhịn đói: chỉ cần ăn đúng lượng, đủ đạm, nhiều rau và hạn chế đồ ngọt, mỡ bụng sẽ giảm dần cùng với mỡ toàn thân. Bài viết này đưa ra nguyên tắc và một thực đơn 7 ngày bằng món cơm nhà quen thuộc để bạn áp dụng ngay.
+
+## Vì sao mỡ bụng khó giảm?
+
+Trước khi xây thực đơn, bạn cần hiểu đúng một điều: **không có món ăn nào đốt riêng mỡ bụng**. Cơ thể lấy năng lượng từ mỡ ở khắp nơi, và vùng bụng thường là nơi tích nhiều và giảm chậm, đặc biệt ở nam giới và phụ nữ sau sinh hoặc tuổi trung niên.
+
+Một số thói quen khiến mỡ bụng tích tụ nhanh:
+
+- Uống nhiều trà sữa, nước ngọt, cà phê sữa đường mỗi ngày
+- Ăn tối muộn, ăn vặt sau bữa tối
+- Ăn ít đạm, nhiều tinh bột tinh chế (cơm trắng nhiều, bánh mì, mì gói)
+- Ngủ ít, căng thẳng kéo dài
+- Uống rượu bia thường xuyên
+- Ngồi nhiều, ít vận động
+
+Vì vậy, thực đơn giảm mỡ bụng hiệu quả là thực đơn giúp bạn **giảm tổng calo vừa phải** và sửa được những thói quen trên.
+
+## Nguyên tắc xây thực đơn giảm mỡ bụng
+
+1. **Thâm hụt calo nhẹ**: ăn ít hơn mức tiêu hao khoảng 300–500 kcal mỗi ngày. Với nhiều chị em văn phòng, tổng năng lượng thường rơi vào khoảng 1.300–1.600 kcal; nam giới khoảng 1.700–2.100 kcal (mức ước tính, tùy cân nặng và vận động).
+2. **Đủ đạm**: khoảng 1,6–2g protein cho mỗi kg cân nặng. Đạm giúp no lâu và giữ cơ khi giảm mỡ.
+3. **Rau ở mọi bữa**: rau xanh nhiều chất xơ, ít calo, giúp no và tiêu hóa tốt.
+4. **Tinh bột có kiểm soát**: không cần bỏ cơm, chỉ cần giữ khoảng 1/2–1 chén mỗi bữa chính, có thể thay bằng gạo lứt, khoai lang, bắp.
+5. **Ít dầu, ít đường**: ưu tiên luộc, hấp, kho nhạt, áp chảo ít dầu; bỏ nước ngọt và hạn chế bánh kẹo.
+6. **Uống đủ nước**: khoảng 2–2,5 lít mỗi ngày, nhiều hơn nếu tập luyện.
+
+## Thực phẩm nên ăn và nên hạn chế
+
+**Nên ăn nhiều:**
+
+- Đạm nạc: ức gà, thịt heo nạc, cá, tôm, trứng, đậu hũ, sữa chua không đường
+- Rau xanh: cải, rau muống, bông cải, bắp cải, dưa leo, cà chua, mướp
+- Tinh bột tốt: gạo lứt, khoai lang, yến mạch, bắp luộc
+- Chất béo tốt (lượng vừa phải): đậu phộng, mè, cá béo, một ít dầu ăn khi nấu
+
+**Nên hạn chế:**
+
+- Đồ chiên ngập dầu, da gà, thịt ba chỉ nhiều mỡ
+- Trà sữa, nước ngọt, nước ép đóng chai nhiều đường
+- Bánh ngọt, bánh mì ngọt, snack
+- Rượu bia
+
+## Thực đơn giảm mỡ bụng 7 ngày bằng cơm nhà
+
+Thực đơn dưới đây dành cho người trưởng thành khỏe mạnh, mỗi ngày khoảng **1.400–1.600 kcal (ước tính)**. Nam giới hoặc người tập nặng có thể tăng thêm 1/2 chén cơm và một phần đạm ở bữa trưa và tối.
+
+**Ngày 1**
+
+- Sáng: 2 quả trứng luộc + 1 củ khoai lang nhỏ + 1 ly trà không đường
+- Trưa: 1 chén cơm gạo lứt + ức gà áp chảo + rau muống luộc
+- Tối: cá basa hấp gừng + canh bí đỏ + 1/2 chén cơm
+
+**Ngày 2**
+
+- Sáng: yến mạch nấu sữa không đường + 1 quả chuối nhỏ
+- Trưa: 1 chén cơm + thịt heo nạc kho nhạt + canh cải xanh
+- Tối: đậu hũ sốt cà chua + bông cải luộc + 1/2 chén cơm
+
+**Ngày 3**
+
+- Sáng: 1 ổ bánh mì nhỏ kẹp trứng ốp ít dầu + dưa leo
+- Trưa: 1 chén cơm gạo lứt + tôm rim nhạt + bắp cải xào ít dầu
+- Tối: gỏi gà bắp cải + 1 hộp sữa chua không đường
+
+**Ngày 4**
+
+- Sáng: 1 bắp luộc + 1 ly sữa đậu nành không đường
+- Trưa: 1 chén cơm + cá thu kho cà chua + rau lang luộc
+- Tối: canh chua cá lóc + rau sống + 1/2 chén cơm
+
+**Ngày 5**
+
+- Sáng: 2 quả trứng chiên ít dầu + 1 lát bánh mì đen + cà chua
+- Trưa: 1 chén cơm gạo lứt + thịt bò xào bông cải (ít dầu)
+- Tối: ức gà luộc + salad dưa leo cà chua + 1 củ khoai lang nhỏ
+
+**Ngày 6**
+
+- Sáng: phở gà (bát nhỏ, ít bánh, thêm rau, không chan nước béo)
+- Trưa: 1 chén cơm + đậu hũ nhồi thịt hấp + canh mướp
+- Tối: tôm luộc + rau cải luộc + 1/2 chén cơm
+
+**Ngày 7**
+
+- Sáng: yến mạch + sữa chua không đường + vài lát táo
+- Trưa: 1 chén cơm + gà kho gừng (bỏ da) + canh rau ngót
+- Tối: cá hấp xì dầu + bông cải, cà rốt luộc + 1/2 chén cơm
+
+Bữa phụ (nếu đói): 1 quả táo, ổi, 1 hộp sữa chua không đường hoặc một nắm nhỏ đậu phộng rang (khoảng 15–20g).
+
+## Mẹo giúp thực đơn giảm mỡ bụng hiệu quả hơn
+
+- **Ăn rau trước, đạm sau, cơm cuối** để no nhanh và ăn ít cơm hơn
+- **Ăn tối trước 20h** và hạn chế ăn vặt sau bữa tối
+- Nấu sẵn đạm và rau cho 2–3 ngày để không bị cám dỗ đồ ăn ngoài
+- Dùng chén nhỏ, cân thử vài lần để quen với khẩu phần
+- **Ngủ 7–8 tiếng**, vì thiếu ngủ làm tăng cảm giác thèm ăn
+- Kết hợp tập luyện: tập sức mạnh 3 buổi/tuần + đi bộ 7.000–10.000 bước/ngày giúp giảm mỡ nhanh và giữ dáng săn chắc hơn
+
+## Câu hỏi thường gặp về thực đơn giảm mỡ bụng
+
+### Bao lâu thì thấy bụng nhỏ lại?
+
+Mỗi người khác nhau. Nếu ăn đúng và tập đều, nhiều người bắt đầu thấy vòng eo thay đổi sau khoảng 3–6 tuần. Mức giảm cân hợp lý thường là **0,5–1 kg mỗi tuần**; giảm nhanh hơn dễ mất cơ và tăng cân trở lại.
+
+### Có cần bỏ hẳn cơm để giảm mỡ bụng không?
+
+Không cần. Cơm không làm béo nếu bạn ăn đúng lượng. Bỏ cơm hoàn toàn thường khiến bạn mệt, thèm ăn và khó duy trì lâu dài.
+
+### Uống nước chanh, giấm táo có làm tan mỡ bụng không?
+
+Không có bằng chứng cho thấy các loại nước này đốt mỡ bụng. Chúng chỉ nên xem là đồ uống ít calo thay cho nước ngọt. Uống nhiều khi đói còn có thể gây hại dạ dày.
+
+### Có nên nhịn ăn sáng để giảm mỡ bụng?
+
+Bỏ bữa không phải điều bắt buộc. Quan trọng là tổng calo cả ngày. Nếu bỏ bữa sáng khiến bạn ăn bù nhiều hơn vào buổi trưa và tối, hãy ăn sáng đầy đủ đạm như thực đơn trên.
+
+### Ai cần hỏi bác sĩ trước khi áp dụng?
+
+Người đang **mang thai, cho con bú, có bệnh tiểu đường, huyết áp, dạ dày, thận** hoặc đang dùng thuốc nên hỏi ý kiến bác sĩ trước khi thay đổi chế độ ăn.
+
+## Kết luận
+
+Một **thực đơn giảm mỡ bụng** hiệu quả không cần cầu kỳ: ăn thâm hụt calo nhẹ, đủ đạm, nhiều rau, tinh bột vừa phải, bớt đường và dầu mỡ, kết hợp tập luyện và ngủ đủ. Mỡ bụng sẽ giảm dần theo mỡ toàn thân nếu bạn kiên trì vài tuần đến vài tháng.
+
+Thực đơn trên là mẫu tham khảo chung. Mỗi người có cân nặng, công việc và mục tiêu khác nhau nên khẩu phần cũng cần điều chỉnh riêng. Nếu bạn muốn có **thực đơn và giáo án tập riêng** phù hợp với cơ thể mình, hãy để Coach Tuấn Đạt khám cơ thể và **theo sát bạn mỗi ngày qua Zalo** nhé.`,
+  },
 ].map((p, i) => ({
   id: `seed-${i + 1}`,
   seed: true,
