@@ -3132,6 +3132,104 @@ Tập gym có giảm cân không? Có, khi bạn **tập tạ đều 3–4 buổ
 
 Nếu bạn muốn có **giáo án tập gym và thực đơn riêng** phù hợp với cơ thể, lịch làm việc và mục tiêu của mình, hãy nhận **khám cơ thể + thực đơn & giáo án 3 ngày miễn phí**. Coach Tuấn Đạt sẽ thiết kế lộ trình riêng và theo sát bạn mỗi ngày qua Zalo.`,
   },
+  {
+    slug: "1-to-pho-bao-nhieu-calo-an-pho-co-beo-khong",
+    category: "dinh-duong",
+    image: "/images/bai-viet/1-to-pho-bao-nhieu-calo-an-pho-co-beo-khong.jpg",
+    publishedAt: "2026-12-17T03:30:00.000Z",
+    title: "1 Tô Phở Bao Nhiêu Calo? Ăn Phở Có Béo Không, Ăn Sao Để Giảm Cân",
+    excerpt: "1 tô phở bao nhiêu calo? Bảng calo ước tính phở bò tái, phở chín, phở gà, phở đặc biệt và cách gọi, cách ăn phở để vẫn giảm cân, giảm mỡ mà không phải bỏ món yêu thích.",
+    content: `**1 tô phở bao nhiêu calo** là câu hỏi rất nhiều người đặt ra khi bắt đầu giảm cân, vì phở gần như là bữa sáng "quốc dân" của người Việt. Câu trả lời ngắn gọn: **một tô phở bò cỡ vừa ở quán thường vào khoảng 400–550 kcal (ước tính)**, tùy lượng bánh phở, loại thịt và độ béo của nước dùng. Tin vui là bạn hoàn toàn có thể ăn phở khi giảm mỡ, miễn là biết cách chọn và cân đối với các bữa còn lại trong ngày.
+
+## 1 tô phở bao nhiêu calo? Bảng calo ước tính
+
+Mỗi quán nấu một kiểu, nên các con số dưới đây chỉ là **mức ước tính** cho một tô cỡ vừa (khoảng 200–250g bánh phở):
+
+- **Phở bò tái**: khoảng **400–480 kcal**
+- **Phở bò chín (nạm, gầu)**: khoảng **450–550 kcal**, gầu và nạm nhiều mỡ hơn thịt tái
+- **Phở đặc biệt (tái, nạm, gầu, bò viên, gân)**: khoảng **550–700 kcal**
+- **Phở gà (thịt lườn, bỏ da)**: khoảng **380–450 kcal**
+- **Phở gà có da, lòng gà**: khoảng **450–550 kcal**
+- **Phở xào, phở áp chảo**: thường từ **600–800 kcal** vì dùng nhiều dầu
+
+Nếu bạn gọi tô lớn, thêm trứng chần, quẩy hoặc chan thêm nước béo, con số có thể tăng thêm 100–300 kcal.
+
+## Calo trong tô phở đến từ đâu?
+
+Để ăn phở thông minh, bạn nên hiểu từng thành phần đóng góp bao nhiêu năng lượng:
+
+1. **Bánh phở**: khoảng **140 kcal/100g** (bánh phở tươi). Một tô thường có 200–250g, tức khoảng **280–350 kcal**, đây là phần chiếm nhiều calo nhất.
+2. **Thịt**: 60–80g thịt bò tái cho khoảng 90–130 kcal và 14–18g protein. Gầu, nạm, bò viên có nhiều mỡ hơn nên calo cao hơn.
+3. **Nước dùng**: nước ninh xương có lớp mỡ nổi, một tô có thể thêm **50–120 kcal** tùy quán và việc bạn có chan "nước béo" hay không.
+4. **Rau thơm, giá, chanh, ớt**: gần như không đáng kể về calo nhưng giúp no lâu hơn.
+5. **Đồ ăn kèm**: một chiếc quẩy khoảng 150–250 kcal, một quả trứng chần khoảng 70–80 kcal.
+
+Như vậy, phần tinh bột từ bánh phở và chất béo trong nước dùng, đồ ăn kèm mới là thứ quyết định tô phở "nặng" hay "nhẹ".
+
+## Ăn phở có béo không?
+
+**Ăn phở không tự làm bạn béo.** Tăng hay giảm cân phụ thuộc vào tổng năng lượng nạp vào so với năng lượng tiêu hao trong cả ngày. Một tô phở bò tái khoảng 450 kcal hoàn toàn có thể nằm gọn trong thực đơn giảm cân của nhiều người.
+
+Phở chỉ dễ gây tăng cân khi:
+
+- Ăn tô lớn, thêm quẩy, thêm bánh phở thường xuyên
+- Chọn nhiều gầu, nạm, bò viên và chan nước béo
+- Ăn phở vào bữa tối muộn rồi đi ngủ ngay, trong khi các bữa khác cũng đã nhiều calo
+- Ăn phở xong vẫn "tráng miệng" bằng trà sữa, nước ngọt
+
+Điểm cần lưu ý thêm là **lượng muối (natri)**: nước dùng phở thường khá mặn. Uống hết nước có thể khiến bạn nạp lượng muối cao, dễ giữ nước, cân sáng hôm sau tăng nhẹ. Đây là nước chứ không phải mỡ, nhưng về lâu dài vẫn nên hạn chế ăn mặn, nhất là người có huyết áp cao.
+
+## Cách ăn phở để giảm cân, giảm mỡ
+
+Bạn không cần bỏ phở, chỉ cần điều chỉnh vài thói quen:
+
+1. **Chọn thịt nạc**: ưu tiên phở bò tái, thịt thăn hoặc phở gà lườn bỏ da thay vì gầu, nạm, bò viên.
+2. **Xin ít bánh, nhiều thịt**: nói "ít bánh, thêm thịt" để giảm tinh bột và tăng protein, giúp no lâu và giữ cơ khi giảm cân.
+3. **Ăn nhiều rau**: thêm giá, rau thơm, hành để tăng chất xơ và cảm giác no.
+4. **Không chan nước béo, không uống hết nước**: chỉ cần bỏ phần nước cuối tô đã cắt bớt được chất béo và muối.
+5. **Bỏ quẩy**: đây là món chiên ngập dầu, calo cao mà ít dinh dưỡng.
+6. **Ăn chậm**: dành 15–20 phút cho tô phở để não kịp nhận tín hiệu no.
+
+Một tô phở bò tái "ít bánh, thêm thịt, không nước béo, không quẩy" có thể giảm xuống còn khoảng **350–420 kcal (ước tính)** mà lượng protein lại cao hơn.
+
+## Nên ăn phở vào bữa nào khi giảm cân?
+
+**Bữa sáng hoặc bữa trưa** là thời điểm hợp lý nhất để ăn phở, vì bạn còn cả ngày để vận động và tiêu hao năng lượng. Nếu sáng đã ăn phở, các bữa sau nên ưu tiên:
+
+- Nhiều rau xanh, canh rau
+- Đạm nạc như cá, ức gà, trứng, đậu phụ
+- Lượng cơm vừa phải, khoảng nửa đến một bát
+
+Nếu muốn ăn phở buổi tối, hãy chọn tô nhỏ, ít bánh và ăn trước giờ ngủ ít nhất 2–3 tiếng.
+
+## Câu hỏi thường gặp về calo trong phở
+
+**Ăn phở mỗi ngày có sao không?**
+
+Về mặt calo thì có thể, nếu tổng năng lượng trong ngày vẫn phù hợp. Tuy nhiên ăn một món liên tục dễ thiếu đa dạng dinh dưỡng và nạp nhiều muối. Nên xen kẽ phở với bún, cơm nhà, xôi ít mỡ, bánh mì trứng và các bữa nhiều rau.
+
+**Phở gà hay phở bò ít calo hơn?**
+
+Phở gà lườn bỏ da thường ít calo hơn một chút. Còn phở bò tái thịt thăn có lượng protein tương đương. Điều quan trọng hơn là phần thịt nạc hay mỡ và lượng bánh phở.
+
+**Phở ăn liền (phở gói) bao nhiêu calo?**
+
+Một gói phở ăn liền thường khoảng **300–400 kcal (ước tính)**, nhưng ít protein, ít rau và khá nhiều muối. Nếu ăn, hãy thêm trứng, rau và bỏ bớt gói gia vị dầu.
+
+**Người tập gym ăn phở có được không?**
+
+Được. Phở bò tái thêm thịt là bữa ăn khá tốt sau buổi tập vì có cả tinh bột lẫn protein. Chỉ cần tính vào tổng calo và protein trong ngày.
+
+## Lưu ý cho người có vấn đề sức khỏe
+
+Các con số trong bài là mức ước tính cho người khỏe mạnh. Nếu bạn có **bệnh tăng huyết áp, bệnh thận, tiểu đường, đang mang thai** hoặc đang điều trị bệnh, hãy hỏi ý kiến bác sĩ hoặc chuyên gia dinh dưỡng về lượng muối, tinh bột phù hợp trước khi thay đổi chế độ ăn.
+
+## Kết luận
+
+Tóm lại, **1 tô phở bao nhiêu calo** phụ thuộc vào cách bạn gọi và cách bạn ăn: trung bình khoảng 400–550 kcal, có thể giảm còn khoảng 350–420 kcal nếu chọn thịt nạc, ít bánh, bỏ nước béo và quẩy. Phở không phải "kẻ thù" của việc giảm cân, điều quan trọng là tổng năng lượng cả ngày, đủ protein và tập luyện đều đặn.
+
+Nếu bạn muốn có **thực đơn và giáo án riêng** được tính sẵn calo theo cơ thể, công việc và món ăn quen thuộc của mình, hãy nhận **khám cơ thể + thực đơn & giáo án 3 ngày miễn phí**. Coach Tuấn Đạt sẽ thiết kế lộ trình riêng và theo sát bạn mỗi ngày qua Zalo.`,
+  },
 ].map((p, i) => ({
   id: `seed-${i + 1}`,
   seed: true,
