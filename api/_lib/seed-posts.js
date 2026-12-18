@@ -3230,6 +3230,142 @@ Tóm lại, **1 tô phở bao nhiêu calo** phụ thuộc vào cách bạn gọi
 
 Nếu bạn muốn có **thực đơn và giáo án riêng** được tính sẵn calo theo cơ thể, công việc và món ăn quen thuộc của mình, hãy nhận **khám cơ thể + thực đơn & giáo án 3 ngày miễn phí**. Coach Tuấn Đạt sẽ thiết kế lộ trình riêng và theo sát bạn mỗi ngày qua Zalo.`,
   },
+  {
+    slug: "thuc-don-tang-co-cho-nam-tap-gym-com-nha",
+    category: "thuc-don",
+    image: "/images/bai-viet/thuc-don-tang-co-cho-nam-tap-gym-com-nha.jpg",
+    publishedAt: "2026-12-18T03:30:00.000Z",
+    title: "Thực Đơn Tăng Cơ Cho Nam Tập Gym: 7 Ngày Cơm Nhà Đủ Đạm, Dễ Nấu",
+    excerpt: "Thực đơn tăng cơ cho nam tập gym bằng món cơm nhà quen thuộc: cách tính calo và protein, thực đơn mẫu 7 ngày khoảng 2.300–2.600 kcal và những lỗi ăn uống khiến tập mãi không lên cơ.",
+    content: `**Thực đơn tăng cơ cho nam** là câu hỏi gần như ai mới tập gym cũng gặp: tập chăm mà cơ không lên, hoặc cân tăng nhưng chủ yếu là mỡ bụng. Thực tế, tăng cơ phụ thuộc rất nhiều vào việc bạn ăn **đủ năng lượng, đủ đạm và đều đặn mỗi ngày**. Bài viết này giúp bạn tự tính nhu cầu và đưa ra thực đơn mẫu 7 ngày bằng món cơm nhà dễ nấu, không cần thực phẩm đắt tiền.
+
+## Muốn tăng cơ, nam giới cần ăn bao nhiêu?
+
+Cơ bắp chỉ phát triển khi có đủ "nguyên liệu" và năng lượng để xây dựng. Có 3 con số bạn nên nắm:
+
+1. **Tổng calo**: ăn dư nhẹ khoảng 200–300 kcal so với mức tiêu hao. Với nam giới 60–70kg, tập 3–5 buổi mỗi tuần, mức này thường vào khoảng 2.300–2.700 kcal mỗi ngày (mức ước tính, tùy chiều cao, công việc và cường độ tập).
+2. **Protein**: khoảng 1,6–2,2g cho mỗi kg cân nặng. Người 65kg cần khoảng 105–140g đạm mỗi ngày.
+3. **Tinh bột và chất béo**: tinh bột là nguồn năng lượng chính cho buổi tập, không nên cắt. Chất béo chiếm khoảng 20–30% tổng calo.
+
+Nếu bạn đang có nhiều mỡ bụng, hãy ăn ở mức **ngang mức tiêu hao** thay vì dư calo, để vừa giữ dáng vừa lên cơ từ từ.
+
+## Nguyên tắc xây thực đơn tăng cơ cho nam
+
+- **Chia 4–5 bữa mỗi ngày**: 3 bữa chính và 1–2 bữa phụ giúp bạn ăn đủ mà không bị quá no.
+- **Bữa nào cũng có đạm**: mỗi bữa khoảng 25–40g protein, chia đều thay vì dồn vào một bữa.
+- **Ưu tiên tinh bột quanh buổi tập**: bữa trước và sau tập nên có cơm, khoai, bánh mì hoặc yến mạch.
+- **Rau xanh mỗi bữa chính**: bổ sung chất xơ, vitamin và giúp tiêu hóa tốt khi ăn nhiều đạm.
+- **Ít đồ chiên, ít nước ngọt**: tăng cơ không có nghĩa là ăn gì cũng được. Calo "rỗng" chủ yếu làm tăng mỡ.
+- **Uống đủ nước**: khoảng 2,5–3 lít mỗi ngày, nhiều hơn vào ngày tập nặng.
+
+## Thực phẩm giàu đạm dễ mua cho người Việt
+
+Dưới đây là lượng protein ước tính của các món quen thuộc:
+
+- **Ức gà** (100g đã nấu chín): khoảng 30g protein, 165 kcal
+- **Thịt heo nạc** (100g sống): khoảng 20–21g protein
+- **Thịt bò nạc** (100g sống): khoảng 20–22g protein
+- **Cá** (100g phi lê cá basa, cá thu, cá ngừ...): khoảng 18–25g protein
+- **Trứng gà** (1 quả khoảng 50g): khoảng 6g protein, 70–75 kcal
+- **Đậu hũ** (100g): khoảng 8g protein
+- **Sữa tươi không đường** (1 hộp 180ml): khoảng 5–6g protein
+- **Sữa chua không đường** (1 hộp 100g): khoảng 3–4g protein
+- **1 chén cơm trắng** (khoảng 150g): khoảng 4g protein, 200 kcal
+
+Mẹo nhỏ: kết hợp **đạm động vật và đạm thực vật** trong cùng một ngày giúp bữa ăn đa dạng và tiết kiệm hơn.
+
+## Thực đơn tăng cơ cho nam 7 ngày bằng cơm nhà
+
+Thực đơn dưới đây dành cho nam giới khoảng 60–70kg, mỗi ngày khoảng **2.300–2.600 kcal và 120–140g protein** (mức ước tính). Bạn tăng hoặc giảm lượng cơm để phù hợp với cơ thể mình.
+
+**Ngày 1**
+
+- Sáng: 1 ổ bánh mì + 2 quả trứng ốp ít dầu + 1 hộp sữa tươi không đường
+- Trưa: 2 chén cơm + 150g ức gà áp chảo + rau muống luộc
+- Bữa phụ: 1 quả chuối + 1 hộp sữa chua không đường
+- Tối: 1,5 chén cơm + 150g cá basa kho + canh cải
+
+**Ngày 2**
+
+- Sáng: 1 tô phở bò (thêm thịt, bớt bánh phở nếu cần)
+- Trưa: 2 chén cơm + 150g thịt heo nạc rim + đậu hũ sốt cà chua + rau luộc
+- Bữa phụ: 1 củ khoai lang luộc + 2 quả trứng luộc
+- Tối: 1,5 chén cơm + 150g bò xào bông cải + canh bí
+
+**Ngày 3**
+
+- Sáng: 60g yến mạch nấu với sữa tươi + 1 quả chuối
+- Trưa: 2 chén cơm + 150g ức gà luộc xé + rau cải xào tỏi
+- Bữa phụ: 1 ổ bánh mì nhỏ kẹp trứng
+- Tối: 1,5 chén cơm + 150g cá thu sốt cà + canh rau ngót
+
+**Ngày 4**
+
+- Sáng: 1 dĩa xôi đậu xanh nhỏ + 2 quả trứng luộc
+- Trưa: 2 chén cơm + 150g thịt heo nạc luộc + trứng chiên ít dầu + dưa leo
+- Bữa phụ: 1 hộp sữa chua + 1 nắm đậu phộng nhỏ (khoảng 20g)
+- Tối: 1,5 chén cơm gạo lứt + 150g tôm rang + canh mướp
+
+**Ngày 5**
+
+- Sáng: 1 tô bún bò hoặc hủ tiếu (ưu tiên nhiều thịt)
+- Trưa: 2 chén cơm + 150g gà kho gừng (bỏ da) + rau luộc
+- Bữa phụ: 1 củ khoai lang + 1 hộp sữa tươi không đường
+- Tối: 1,5 chén cơm + 200g đậu hũ nhồi thịt + canh cải bẹ xanh
+
+**Ngày 6**
+
+- Sáng: 1 ổ bánh mì + 2 quả trứng + 1 ly sữa đậu nành ít đường
+- Trưa: 2 chén cơm + 150g bò xào hành tây + canh chua
+- Bữa phụ: 1 quả chuối + 2 quả trứng luộc
+- Tối: 1,5 chén cơm + 150g cá hấp gừng + rau luộc
+
+**Ngày 7**
+
+- Sáng: 1 dĩa cơm tấm sườn nạc (ít mỡ hành, ít nước mắm đường)
+- Trưa: 2 chén cơm + 150g ức gà nướng + salad dưa leo cà chua
+- Bữa phụ: 1 hộp sữa chua + 1 quả táo
+- Tối: 1,5 chén cơm + 150g thịt heo nạc kho trứng + canh rau dền
+
+## Ăn gì trước và sau buổi tập?
+
+- **Trước tập 1–2 tiếng**: một bữa nhẹ có tinh bột và chút đạm, ví dụ khoai lang và trứng, hoặc bánh mì và sữa.
+- **Sau tập**: trong vài giờ sau tập, ăn một bữa đủ đạm và tinh bột, ví dụ cơm với ức gà hoặc cá. Không cần quá lo về "cửa sổ 30 phút", quan trọng hơn là tổng đạm cả ngày.
+
+Nếu khó ăn đủ đạm bằng bữa ăn, bạn có thể dùng thêm whey protein như một bữa phụ tiện lợi, nhưng đó chỉ là thực phẩm bổ sung, không thay được bữa cơm.
+
+## Những lỗi khiến tập mãi không lên cơ
+
+1. **Ăn quá ít**: nhiều bạn sợ béo nên ăn như người ăn kiêng, cơ thể không đủ năng lượng để xây cơ.
+2. **Ăn dư quá nhiều**: ngược lại, ăn "bulk bẩn" với trà sữa, đồ chiên khiến mỡ bụng tăng nhanh hơn cơ.
+3. **Đạm dồn vào một bữa**: sáng ăn qua loa, tối ăn rất nhiều thịt. Nên chia đều các bữa.
+4. **Ngủ ít**: ngủ dưới 6 tiếng làm phục hồi kém, ảnh hưởng đến việc tăng cơ.
+5. **Không theo dõi**: không cân, không đo vòng bụng nên không biết mình đang tăng cơ hay tăng mỡ.
+
+## Câu hỏi thường gặp về thực đơn tăng cơ cho nam
+
+**Không ăn ức gà thì có tăng cơ được không?**
+
+Hoàn toàn được. Thịt heo nạc, bò, cá, trứng, đậu hũ đều là nguồn đạm tốt. Quan trọng là tổng lượng đạm mỗi ngày.
+
+**Tăng cơ có cần bỏ cơm trắng không?**
+
+Không cần. Cơm là nguồn năng lượng rẻ và dễ ăn, giúp bạn tập khỏe hơn. Chỉ cần điều chỉnh lượng cơm theo mục tiêu.
+
+**Bao lâu thì thấy cơ lên?**
+
+Người mới tập ăn uống và tập đúng thường thấy cơ thể săn chắc hơn sau khoảng 6–8 tuần, nhưng tốc độ mỗi người khác nhau. Hãy kiên trì và theo dõi bằng ảnh, số đo thay vì chỉ nhìn cân.
+
+**Người có bệnh lý có áp dụng được không?**
+
+Nếu bạn có bệnh thận, gan, tiểu đường, gout hoặc vấn đề sức khỏe khác, hãy hỏi ý kiến bác sĩ trước khi tăng lượng đạm hoặc thay đổi chế độ ăn.
+
+## Kết luận
+
+Một **thực đơn tăng cơ cho nam** hiệu quả không cần cầu kỳ: đủ calo, đủ đạm chia đều các bữa, tinh bột quanh buổi tập, nhiều rau và ngủ đủ giấc. Bắt đầu từ thực đơn mẫu 7 ngày ở trên, theo dõi cân nặng và vòng bụng mỗi tuần, rồi điều chỉnh lượng cơm cho phù hợp với cơ thể bạn.
+
+Nếu bạn muốn có thực đơn và giáo án được tính riêng theo cân nặng, lịch làm việc và mục tiêu của mình, hãy nhận **khám cơ thể + thực đơn & giáo án 3 ngày miễn phí** từ Coach Tuấn Đạt, được theo sát và điều chỉnh mỗi ngày qua Zalo.`,
+  },
 ].map((p, i) => ({
   id: `seed-${i + 1}`,
   seed: true,
