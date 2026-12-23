@@ -3604,6 +3604,108 @@ Sau đó thử tập cố định một khung giờ trong 3–4 tuần, theo dõ
 
 Nếu bạn muốn có giáo án tập gym và thực đơn cơm nhà được thiết kế riêng theo lịch làm việc của mình, hãy để Coach Tuấn Đạt khám cơ thể miễn phí và theo sát bạn mỗi ngày qua Zalo nhé.`,
   },
+  {
+    slug: "1-qua-bo-bao-nhieu-calo-an-bo-co-beo-khong",
+    category: "dinh-duong",
+    image: "/images/bai-viet/1-qua-bo-bao-nhieu-calo-an-bo-co-beo-khong.jpg",
+    publishedAt: "2026-12-23T03:30:00.000Z",
+    title: "1 Quả Bơ Bao Nhiêu Calo? Ăn Bơ Có Béo Không, Ăn Sao Để Giảm Mỡ",
+    excerpt: "1 quả bơ bao nhiêu calo và ăn bơ có béo không? Bảng calo bơ sáp, bơ booth, sinh tố bơ, bơ dầm sữa và cách ăn bơ đúng lượng để vẫn giảm mỡ, giữ cơ.",
+    content: `**1 quả bơ bao nhiêu calo** là câu hỏi rất nhiều người đặt ra khi nghe bơ vừa "healthy" lại vừa "nhiều chất béo". Câu trả lời ngắn gọn: **100g thịt quả bơ cho khoảng 160 kcal**, còn **1 quả bơ sáp Việt Nam cỡ vừa (phần ăn được khoảng 200–250g) cho khoảng 320–400 kcal**. Bơ không làm bạn béo nếu ăn đúng lượng, nhưng cũng không phải món "ăn bao nhiêu cũng được". Bài viết này giúp bạn tính calo bơ cho đúng và biết cách đưa bơ vào thực đơn giảm mỡ.
+
+## 1 quả bơ bao nhiêu calo?
+
+Lượng calo của bơ phụ thuộc chủ yếu vào **khối lượng phần thịt quả** (đã bỏ vỏ và hạt). Vỏ và hạt bơ chiếm khoảng 25–35% khối lượng cả quả, nên đừng lấy cân nặng nguyên quả để tính.
+
+Các con số **ước tính** cho 100g thịt quả bơ:
+
+- **Năng lượng**: khoảng **160 kcal**
+- **Chất béo**: khoảng 14–15g (phần lớn là chất béo không bão hòa đơn)
+- **Tinh bột (carb)**: khoảng 8–9g, trong đó **chất xơ khoảng 6–7g**
+- **Đường**: rất thấp, dưới 1g
+- **Protein**: khoảng 2g
+- Ngoài ra có **kali, vitamin K, vitamin E, folate** và một số vitamin nhóm B
+
+Như vậy, khoảng **80% năng lượng của bơ đến từ chất béo**. Đây là lý do bơ "nặng calo" hơn hẳn các loại trái cây khác như cam, ổi hay thanh long.
+
+## Bảng calo các loại bơ và món từ bơ phổ biến
+
+Dưới đây là mức calo **ước tính** để bạn tham khảo nhanh. Con số thực tế thay đổi theo kích cỡ quả và cách pha chế.
+
+- **1 quả bơ sáp cỡ vừa (thịt quả 200–250g)**: khoảng 320–400 kcal
+- **1 quả bơ booth to (thịt quả 350–450g)**: khoảng 500–650 kcal
+- **1 quả bơ Hass nhỏ nhập khẩu (thịt quả khoảng 130–140g)**: khoảng 210–230 kcal
+- **1/4 quả bơ sáp vừa (khoảng 50–60g)**: khoảng 80–100 kcal
+- **1 ly sinh tố bơ có sữa đặc (400–500ml)**: khoảng 400–600 kcal
+- **1 chén bơ dầm sữa đặc, đá**: khoảng 350–500 kcal
+- **1 ly kem bơ (bơ dầm + kem dừa)**: khoảng 450–650 kcal
+
+Bạn có thể thấy: **bản thân quả bơ không quá đáng sợ, nhưng sữa đặc, đường và kem mới là thứ đẩy calo lên rất nhanh**. Một ly sinh tố bơ ngoài hàng có thể ngang một bữa cơm.
+
+## Ăn bơ có béo không?
+
+**Không có thực phẩm nào tự làm bạn béo.** Tăng mỡ xảy ra khi tổng calo bạn nạp vào trong nhiều ngày, nhiều tuần **lớn hơn** lượng calo cơ thể tiêu hao. Bơ chỉ khiến bạn tăng cân khi nó làm bạn vượt mức calo đó.
+
+Một số tình huống thường gặp khiến người ta "ăn bơ mà béo":
+
+1. **Ăn cả quả bơ to mỗi ngày** như ăn trái cây bình thường, cộng thêm 400–600 kcal mà không tính vào thực đơn.
+2. **Uống sinh tố bơ sữa đặc** thay vì ăn bơ nguyên chất, và nghĩ rằng "bơ là healthy".
+3. **Ăn bơ chung với bữa ăn đã nhiều dầu mỡ**, ví dụ cơm chiên, đồ xào nhiều dầu.
+
+Ngược lại, khi bạn ăn **khoảng 1/4 đến 1/2 quả bơ vừa** và tính nó vào tổng calo trong ngày, bơ hoàn toàn có thể nằm trong thực đơn giảm mỡ.
+
+## Lợi ích của bơ với người giảm mỡ, tăng cơ
+
+Nếu ăn đúng lượng, bơ mang lại vài lợi ích đáng giá:
+
+- **Nhiều chất xơ**: 6–7g chất xơ mỗi 100g giúp no lâu, hỗ trợ tiêu hóa, giảm cảm giác thèm ăn vặt.
+- **Chất béo tốt**: chất béo không bão hòa đơn trong bơ là nguồn chất béo lành mạnh, thay thế tốt cho mỡ động vật hay đồ chiên.
+- **Giàu kali**: hữu ích cho người tập luyện ra nhiều mồ hôi.
+- **Hỗ trợ hấp thu vitamin tan trong dầu**: ăn bơ cùng rau xanh giúp cơ thể hấp thu vitamin A, E, K tốt hơn.
+- **Ít đường**: phù hợp với người muốn hạn chế đường trong trái cây.
+
+Tuy vậy, **bơ không phải nguồn protein**. Người tập tăng cơ vẫn cần trứng, thịt nạc, cá, đậu phụ, sữa chua... để đủ đạm mỗi ngày.
+
+## Cách ăn bơ để giảm mỡ hiệu quả
+
+Đây là những nguyên tắc đơn giản Coach thường áp dụng khi lên thực đơn cho người giảm mỡ:
+
+1. **Giữ khẩu phần 50–100g thịt bơ mỗi lần** (khoảng 1/4 đến 1/2 quả vừa), tương đương 80–160 kcal.
+2. **Coi bơ là phần chất béo của bữa ăn**: hôm có bơ thì giảm bớt dầu ăn khi nấu, bớt đậu phộng, hạt điều.
+3. **Ăn bơ nguyên chất hoặc dầm với chút sữa không đường**, sữa chua không đường thay cho sữa đặc.
+4. **Kết hợp bơ với đạm**: bơ + trứng luộc, bơ + ức gà, bơ trộn salad cá ngừ.
+5. **Không dùng bơ để ăn thêm** sau khi đã ăn no; hãy dùng nó thay thế một phần bữa phụ hoặc phần chất béo.
+
+## Gợi ý món bơ cho thực đơn giảm mỡ
+
+Một vài cách ăn dễ làm tại nhà, calo **ước tính**:
+
+- **Salad bơ trứng**: 1/4 quả bơ + 2 quả trứng luộc + rau xà lách, cà chua, chút chanh muối tiêu: khoảng 250–280 kcal, nhiều đạm, no lâu.
+- **Bánh mì nguyên cám phết bơ**: 1 lát bánh mì nguyên cám + 50g bơ dầm + 1 quả trứng ốp ít dầu: khoảng 250–300 kcal, hợp làm bữa sáng.
+- **Bơ dầm sữa chua không đường**: 1/2 quả bơ nhỏ + 1 hộp sữa chua không đường: khoảng 200–230 kcal, thay cho bơ dầm sữa đặc.
+- **Sinh tố bơ ít calo**: 70g bơ + 200ml sữa tươi không đường + đá, không thêm sữa đặc: khoảng 240–260 kcal.
+- **Ức gà áp chảo ăn kèm bơ**: 150g ức gà chín + 50g bơ + rau luộc: khoảng 330–350 kcal.
+
+## Câu hỏi thường gặp về calo của bơ
+
+**Ăn bơ buổi tối có béo không?**
+Giờ ăn không quyết định tăng mỡ; tổng calo trong ngày mới quan trọng. Nếu bạn đã tính phần bơ vào thực đơn, ăn buổi tối vẫn được. Chỉ lưu ý bơ nhiều chất béo, ăn quá no sát giờ ngủ có thể khiến một số người khó tiêu.
+
+**Mỗi ngày nên ăn bao nhiêu bơ?**
+Với người đang giảm mỡ, khoảng **50–100g thịt bơ mỗi ngày** là mức dễ kiểm soát. Người tăng cân, tăng cơ có thể ăn nhiều hơn vì cần thêm calo.
+
+**Bơ có làm tăng mỡ bụng không?**
+Không có thực phẩm nào làm tăng mỡ riêng ở bụng. Mỡ bụng tăng khi bạn dư calo kéo dài, kết hợp ít vận động, ngủ kém.
+
+**Người tiểu đường, bệnh thận có ăn bơ được không?**
+Bơ ít đường nhưng giàu kali. Người có bệnh thận, đang dùng thuốc chống đông (bơ có vitamin K), người tiểu đường hay phụ nữ mang thai nên **hỏi ý kiến bác sĩ** về lượng bơ phù hợp.
+
+## Kết luận
+
+**1 quả bơ bao nhiêu calo?** Khoảng **160 kcal cho mỗi 100g thịt quả**, tức một quả bơ sáp vừa vào khoảng 320–400 kcal. Ăn bơ không làm bạn béo, miễn là bạn giữ khẩu phần 1/4 đến 1/2 quả, tránh sữa đặc, đường, và tính bơ vào tổng calo trong ngày. Dùng đúng cách, bơ là nguồn chất béo tốt, nhiều chất xơ, giúp no lâu khi giảm mỡ.
+
+Nếu bạn muốn có thực đơn cơm nhà và giáo án tập luyện được tính calo riêng theo cơ thể mình, hãy để Coach Tuấn Đạt khám cơ thể miễn phí và theo sát bạn mỗi ngày qua Zalo nhé.`,
+  },
 ].map((p, i) => ({
   id: `seed-${i + 1}`,
   seed: true,
