@@ -3920,6 +3920,129 @@ Người đang đau lưng, thoát vị đĩa đệm, mẹ sau sinh (nhất là c
 
 Nếu bạn muốn có giáo án tập tại nhà và thực đơn cơm nhà được thiết kế riêng theo cơ thể mình, hãy để Coach Tuấn Đạt theo sát bạn mỗi ngày qua Zalo. Bắt đầu với **khám cơ thể + thực đơn & giáo án 3 ngày miễn phí** ngay hôm nay.`,
   },
+  {
+    slug: "bai-tap-nguc-cho-nguoi-moi-tap-gym",
+    category: "tap-gym",
+    image: "/images/bai-viet/bai-tap-nguc-cho-nguoi-moi-tap-gym.jpg",
+    publishedAt: "2026-12-28T03:30:00.000Z",
+    title: "Bài Tập Ngực Cho Người Mới Tập Gym: 6 Bài Cơ Bản Và Giáo Án Mẫu",
+    excerpt: "Bài tập ngực cho người mới tập gym: 6 bài cơ bản dễ học, kỹ thuật đúng, số hiệp và số lần, giáo án ngực mẫu 2 buổi/tuần cùng các lỗi hay gặp cần tránh.",
+    content: `**Bài tập ngực cho người mới tập gym** nên bắt đầu từ vài động tác cơ bản, dễ học và an toàn, thay vì lao vào đẩy tạ thật nặng ngay buổi đầu. Cơ ngực là nhóm cơ lớn ở thân trên, tham gia vào mọi động tác đẩy, nên tập đúng sẽ giúp vóc dáng cân đối, vai và tay sau cũng khỏe hơn. Bài viết này giới thiệu 6 bài tập ngực cơ bản, cách thực hiện, số hiệp, số lần và một giáo án mẫu để bạn áp dụng ngay.
+
+Nếu bạn đang có chấn thương vai, khuỷu tay, cổ tay, bệnh tim mạch hoặc huyết áp cao, hãy **hỏi ý kiến bác sĩ** trước khi tập tạ nặng.
+
+## Cơ ngực gồm những phần nào?
+
+Cơ ngực chủ yếu là **cơ ngực lớn**, thường được chia theo vùng để dễ chọn bài:
+
+- **Ngực trên**: hoạt động nhiều hơn khi đẩy ở ghế dốc lên (khoảng 30 độ).
+- **Ngực giữa**: hoạt động mạnh khi đẩy ở ghế phẳng.
+- **Ngực dưới**: được kích thích nhiều hơn khi đẩy ở ghế dốc xuống hoặc chống xà kép.
+
+Với người mới, bạn **không cần quá chú trọng chia vùng**. Chỉ cần tập đều bài đẩy ghế phẳng và ghế dốc lên, kết hợp một bài ép ngực, là đã đủ phát triển toàn bộ cơ ngực.
+
+## 6 bài tập ngực cho người mới tập gym
+
+### 1. Hít đất (Push-up)
+
+Bài khởi động và nền tảng tốt nhất. Hai tay rộng hơn vai một chút, thân người thẳng từ đầu đến gót, hạ ngực xuống gần sàn rồi đẩy lên. Nếu chưa làm được, hãy chống gối hoặc chống tay lên ghế.
+
+- 2–3 hiệp x 8–15 lần
+
+### 2. Đẩy ngực tạ đơn ghế phẳng (Dumbbell Bench Press)
+
+Với người mới, tạ đơn thường dễ kiểm soát hơn tạ đòn và mỗi bên tay phải tự làm việc. Nằm trên ghế phẳng, bàn chân đặt vững trên sàn, ép nhẹ hai bả vai về sau, hạ tạ xuống ngang ngực rồi đẩy lên.
+
+- 3 hiệp x 8–12 lần
+
+### 3. Đẩy ngực tạ đòn ghế phẳng (Barbell Bench Press)
+
+Bài kinh điển để tăng sức mạnh. Hạ thanh đòn chậm xuống khoảng giữa ngực, khuỷu tay mở chừng 45–70 độ so với thân, không mở ngang vai. Khi tập mức tạ nặng, **nên có người hỗ trợ** hoặc dùng khung có chốt an toàn.
+
+- 3 hiệp x 6–10 lần
+
+### 4. Đẩy ngực ghế dốc lên (Incline Dumbbell Press)
+
+Đặt ghế nghiêng khoảng 30 độ để tập trung vào ngực trên. Ghế dốc quá cao sẽ chuyển phần lớn lực sang vai trước.
+
+- 3 hiệp x 8–12 lần
+
+### 5. Ép ngực máy (Pec Deck / Machine Fly)
+
+Máy giữ quỹ đạo cố định nên rất phù hợp người mới cảm nhận cơ ngực. Khuỷu tay hơi cong, ép hai tay vào giữa, giữ 1 giây rồi mở ra chậm.
+
+- 3 hiệp x 12–15 lần
+
+### 6. Ép ngực cáp (Cable Crossover)
+
+Đứng giữa hai ròng rọc, kéo hai tay chéo xuống phía trước ngực. Bài này giữ căng cơ suốt biên độ, thích hợp làm bài cuối buổi.
+
+- 2–3 hiệp x 12–15 lần
+
+## Giáo án ngực mẫu cho người mới
+
+Người mới thường tập ngực **2 buổi/tuần**, cách nhau ít nhất 48 giờ, ví dụ thứ 2 và thứ 5, hoặc gộp vào các buổi thân trên.
+
+**Buổi A (ưu tiên sức mạnh):**
+
+1. Hít đất khởi động: 2 hiệp x 10 lần
+2. Đẩy ngực tạ đòn ghế phẳng: 3 hiệp x 6–10 lần
+3. Đẩy ngực ghế dốc lên tạ đơn: 3 hiệp x 8–12 lần
+4. Ép ngực máy: 3 hiệp x 12–15 lần
+
+**Buổi B (ưu tiên kiểm soát):**
+
+1. Đẩy ngực tạ đơn ghế phẳng: 3 hiệp x 8–12 lần
+2. Đẩy ngực máy (Chest Press Machine): 3 hiệp x 10–12 lần
+3. Ép ngực cáp: 3 hiệp x 12–15 lần
+4. Hít đất đến gần hết sức: 2 hiệp
+
+Nghỉ **60–90 giây** giữa các hiệp với bài nhẹ, 2–3 phút với bài nặng. Tổng khoảng **8–12 hiệp ngực mỗi tuần** là mức hợp lý cho người mới.
+
+## Chọn mức tạ và tăng tạ thế nào?
+
+- Chọn mức tạ mà bạn làm được đủ số lần với kỹ thuật chuẩn, **còn dư khoảng 1–3 lần** trước khi kiệt sức.
+- Khi làm được số lần cao nhất trong khoảng ở tất cả các hiệp, hãy tăng tạ một chút (ví dụ 1–2,5 kg mỗi bên) ở buổi sau.
+- Ghi chép mức tạ và số lần mỗi buổi để biết mình có tiến bộ không.
+- Tuần đầu nên tập nhẹ để học động tác, cơ có thể đau mỏi 1–3 ngày sau buổi tập, đây là hiện tượng thường gặp.
+
+## Những lỗi hay gặp khi tập ngực
+
+- **Mở khuỷu tay ngang vai**: tăng áp lực lên khớp vai. Hãy giữ khuỷu tay chếch xuống.
+- **Nảy thanh đòn trên ngực**: dùng đà thay vì dùng cơ, dễ chấn thương. Hạ chậm, đẩy có kiểm soát.
+- **Nhấc mông khỏi ghế**: khiến lưng dưới chịu lực. Bàn chân bám sàn, mông luôn chạm ghế.
+- **Không khởi động**: nên dành 5–10 phút làm nóng khớp vai và 1–2 hiệp tạ nhẹ trước hiệp chính.
+- **Chỉ tập ngực, bỏ lưng**: dễ mất cân đối, gù vai. Hãy tập lưng ít nhất tương đương ngực.
+- **Tạ quá nặng so với sức**: kỹ thuật xấu đi, cơ ngực làm việc ít hơn vai và tay sau.
+
+## Ăn uống để ngực phát triển
+
+Tập đúng chỉ là một nửa. Để cơ ngực to và săn chắc hơn, bạn cần:
+
+- **Đủ đạm**: khoảng 1,6–2,2 g protein/kg cân nặng mỗi ngày, từ trứng, ức gà, cá, thịt nạc, đậu phụ, sữa.
+- **Calo phù hợp mục tiêu**: muốn tăng cơ thì ăn dư nhẹ khoảng 200–300 kcal/ngày (ước tính); muốn giảm mỡ thì thâm hụt nhẹ nhưng vẫn giữ đủ đạm.
+- **Ngủ đủ 7–8 tiếng**: cơ phục hồi và phát triển chủ yếu khi nghỉ ngơi.
+
+## Câu hỏi thường gặp về bài tập ngực cho người mới
+
+**Người mới nên tập ngực mấy buổi một tuần?**
+Thường 2 buổi/tuần là đủ. Tập ngực mỗi ngày không giúp ngực to nhanh hơn mà còn khiến cơ không kịp phục hồi.
+
+**Nên tập tạ đơn hay tạ đòn trước?**
+Người mới có thể bắt đầu với tạ đơn và máy để học quỹ đạo, sau đó thêm tạ đòn. Cả hai đều hiệu quả, quan trọng là kỹ thuật và tăng tiến đều.
+
+**Nữ có nên tập ngực không?**
+Có. Tập ngực giúp vòng một săn chắc, tư thế thẳng hơn và không làm cơ thể "thô" như nhiều người lo ngại, vì nữ khó tăng cơ lớn nhanh.
+
+**Bao lâu thì thấy ngực thay đổi?**
+Tùy cơ địa, chế độ ăn và sự đều đặn. Nhiều người cảm nhận sức đẩy tăng sau vài tuần, còn thay đổi về hình thể thường cần vài tháng. Hãy đo vòng ngực và chụp ảnh mỗi 4 tuần để theo dõi.
+
+## Kết luận
+
+**Bài tập ngực cho người mới tập gym** không cần phức tạp: hít đất, đẩy ngực ghế phẳng, ghế dốc lên và một bài ép ngực, tập 2 buổi mỗi tuần với kỹ thuật chuẩn và tăng tạ từ từ là đã tạo nền tảng vững chắc. Kết hợp ăn đủ đạm, ngủ đủ giấc và tập cân đối cả lưng để cơ thể phát triển hài hòa.
+
+Nếu bạn muốn có giáo án gym và thực đơn cơm nhà được thiết kế riêng theo cơ thể, mục tiêu của mình, hãy để Coach Tuấn Đạt theo sát bạn mỗi ngày qua Zalo. Bắt đầu với **khám cơ thể + thực đơn & giáo án 3 ngày miễn phí** ngay hôm nay.`,
+  },
 ].map((p, i) => ({
   id: `seed-${i + 1}`,
   seed: true,
