@@ -4151,6 +4151,130 @@ Không phải vì buổi tối mà béo. Nếu hộp sữa nằm trong tổng ca
 
 Mỗi người có nhu cầu calo và mục tiêu khác nhau, nên không có một con số "chuẩn" cho tất cả. Nếu bạn muốn có **thực đơn và giáo án riêng** phù hợp với cơ thể mình, hãy để lại thông tin để được **khám cơ thể miễn phí** và nhận lộ trình từ Coach Tuấn Đạt, **theo sát mỗi ngày qua Zalo**.`,
   },
+  {
+    slug: "thuc-don-giam-can-cho-nam-7-ngay-com-nha",
+    category: "thuc-don",
+    image: "/images/bai-viet/thuc-don-giam-can-cho-nam-7-ngay-com-nha.jpg",
+    publishedAt: "2026-12-30T03:30:00.000Z",
+    title: "Thực Đơn Giảm Cân Cho Nam 7 Ngày Cơm Nhà: Giảm Mỡ Bụng, Giữ Cơ",
+    excerpt: "Thực đơn giảm cân cho nam 7 ngày bằng món cơm nhà Việt, khoảng 1.800–2.100 kcal mỗi ngày, đủ đạm để giữ cơ, giảm mỡ bụng. Kèm cách xử lý bia rượu, ăn ngoài và lịch tập gợi ý.",
+    content: `**Thực đơn giảm cân cho nam** không cần cầu kỳ hay phải ăn ức gà luộc cả tuần. Với đa số anh em đi làm, cách dễ duy trì nhất là vẫn ăn cơm nhà, đủ 3 bữa, nhưng **chia lại khẩu phần**: đủ đạm, tinh bột vừa phải, nhiều rau, bớt dầu mỡ và bớt bia. Bài viết này gợi ý thực đơn 7 ngày bằng món Việt quen thuộc, mỗi ngày ở mức ước tính khoảng **1.800–2.100 kcal**, kèm cách tự điều chỉnh theo cơ thể và lịch tập.
+
+## Vì sao nam giới cần thực đơn giảm cân riêng?
+
+Nam giới thường có khối lượng cơ cao hơn nữ nên tiêu hao năng lượng nhiều hơn. Một người nam văn phòng ít vận động có thể tiêu hao khoảng **2.200–2.600 kcal/ngày**, người lao động chân tay hoặc tập luyện đều có thể cao hơn (đây là mức ước tính, phụ thuộc chiều cao, cân nặng và mức vận động). Vì vậy:
+
+- Áp thực đơn 1.200–1.300 kcal của nữ cho nam thường quá thấp, dễ mệt, đói, mất cơ và bỏ cuộc giữa chừng.
+- Mỡ ở nam hay tích tụ ở **vùng bụng**, liên quan nhiều tới bia rượu, đồ nhậu, ngủ ít và ít vận động.
+- Nam giới thường muốn vừa giảm mỡ vừa giữ hoặc tăng cơ, nên lượng đạm cần chú ý hơn.
+
+Mục tiêu hợp lý là **thâm hụt khoảng 400–600 kcal/ngày** so với mức tiêu hao, giảm từ từ khoảng 0,5–0,8kg mỗi tuần. Giảm quá nhanh thường kéo theo mất cơ và dễ tăng cân lại.
+
+## Nguyên tắc xây dựng thực đơn giảm cân cho nam
+
+Nắm 5 nguyên tắc dưới đây, bạn có thể tự thay món mà vẫn đúng hướng:
+
+1. **Đủ đạm mỗi bữa**: tổng khoảng **1,6–2g đạm cho mỗi kg cân nặng** mỗi ngày nếu có tập luyện. Người 75kg cần khoảng 120–150g đạm/ngày, chia đều 3–4 bữa.
+2. **Tinh bột vừa phải**: khoảng 1 chén cơm mỗi bữa chính (khoảng 150–180g cơm chín, ước tính 200–240 kcal). Ngày tập nặng có thể thêm, ngày nghỉ bớt đi.
+3. **Rau chiếm nửa đĩa**: rau luộc, canh rau, rau xào ít dầu giúp no lâu mà ít calo.
+4. **Hạn chế dầu mỡ, đồ chiên và nước chấm ngọt**: 1 thìa canh dầu ăn đã khoảng 120 kcal. Ưu tiên luộc, hấp, kho, áp chảo ít dầu.
+5. **Kiểm soát đồ uống**: 1 lon bia 330ml khoảng 140–150 kcal, 1 ly trà sữa có thể 300–500 kcal. Đồ uống là chỗ "rò rỉ" calo lớn nhất của nhiều anh em.
+
+## Khẩu phần mẫu: một ngày khoảng 1.800–2.100 kcal
+
+Đây là cách chia một ngày điển hình (calo là mức ước tính):
+
+- **Bữa sáng (khoảng 400–450 kcal)**: 1 ổ bánh mì trứng ốp ít dầu, hoặc 2–3 quả trứng luộc + 1 củ khoai lang vừa + 1 hộp sữa tươi không đường.
+- **Bữa trưa (khoảng 600–700 kcal)**: 1 chén cơm + 150g thịt nạc hoặc cá + 1 đĩa rau + 1 chén canh.
+- **Bữa phụ chiều (khoảng 200–250 kcal)**: 1 hộp sữa chua không đường + 1 quả chuối, hoặc 1 nắm nhỏ lạc rang (khoảng 20–25g).
+- **Bữa tối (khoảng 550–650 kcal)**: 1 chén cơm (hoặc 2/3 chén) + 150g ức gà, cá, tôm hoặc đậu hũ + rau và canh.
+
+Nếu bạn cao lớn, làm việc nặng hoặc tập gym 4–5 buổi/tuần, có thể cộng thêm 1/2 chén cơm hoặc thêm 1 bữa phụ. Nếu sau 2–3 tuần cân và vòng bụng không đổi, hãy bớt khoảng 150–200 kcal (ví dụ bớt 1/2 chén cơm buổi tối).
+
+## Thực đơn giảm cân cho nam 7 ngày cơm nhà
+
+Các món dưới đây đều dễ nấu, nguyên liệu có ở chợ. Khẩu phần theo khung mẫu ở trên.
+
+**Ngày 1**
+- Sáng: 2 trứng luộc + 1 củ khoai lang + 1 hộp sữa tươi không đường
+- Trưa: cơm + thịt heo nạc kho tiêu + rau muống luộc + canh bí
+- Tối: cơm + ức gà áp chảo + dưa chuột, cà chua + canh cải
+
+**Ngày 2**
+- Sáng: 1 tô phở bò (ít bánh, thêm rau, không chan mỡ)
+- Trưa: cơm + cá basa kho + đậu que luộc + canh chua
+- Tối: cơm + đậu hũ sốt cà chua + 2 quả trứng luộc + rau cải luộc
+
+**Ngày 3**
+- Sáng: bánh mì trứng ốp ít dầu + 1 hộp sữa chua không đường
+- Trưa: cơm + gà luộc xé + rau sống + canh rau ngót
+- Tối: cơm + tôm rang ít dầu + bông cải luộc + canh bầu
+
+**Ngày 4**
+- Sáng: xôi đậu xanh (phần nhỏ) + 2 trứng luộc
+- Trưa: cơm + bò xào rau cần ít dầu + canh mồng tơi
+- Tối: cơm + cá thu hoặc cá ngừ kho + rau lang luộc
+
+**Ngày 5**
+- Sáng: 1 tô bún bò hoặc bún gà (ít bún, thêm rau và thịt)
+- Trưa: cơm + thịt nạc rim + cải thìa luộc + canh bí đỏ
+- Tối: cơm + ức gà luộc + salad rau trộn dầu giấm + canh rau
+
+**Ngày 6**
+- Sáng: yến mạch nấu với sữa tươi không đường + 1 quả chuối
+- Trưa: cơm + cá diêu hồng hấp + rau luộc + canh chua
+- Tối: cơm + trứng chiên ít dầu với hành + đậu hũ luộc + rau xào
+
+**Ngày 7 (ngày linh hoạt)**
+- Sáng: 2 trứng + 1 lát bánh mì + sữa tươi không đường
+- Trưa: ăn ngoài cùng gia đình, chọn món có đạm rõ ràng, ăn vừa no
+- Tối: cơm ít + món đạm luộc hoặc hấp + nhiều rau
+
+Ngày linh hoạt không phải ngày "ăn bù" thả cửa. Bạn vẫn ăn bình thường, chỉ không cần cân đo khắt khe.
+
+## Bia rượu, nhậu và ăn ngoài: xử lý thế nào?
+
+Đây là vấn đề lớn nhất của nhiều anh em khi giảm mỡ bụng. Không cần cấm tuyệt đối, nhưng cần có chiến lược:
+
+- **Giới hạn số lần nhậu**: tối đa 1 buổi/tuần trong giai đoạn giảm mỡ.
+- **Đặt trước số lon**: ví dụ 2–3 lon thay vì "không say không về". 5 lon bia đã khoảng 700 kcal, gần bằng một bữa chính.
+- **Chọn mồi ít dầu**: gà luộc, bò nhúng, hải sản hấp, gỏi, rau. Hạn chế đồ chiên, lòng, nem rán.
+- **Ăn trước khi đi**: ăn một bữa có đạm và rau trước, đỡ ăn mồi quá nhiều.
+- **Bữa cơm hàng quán**: xin ít cơm, thêm rau, chọn món kho, luộc, nướng thay vì chiên.
+
+Rượu bia còn làm giấc ngủ kém và dễ khiến bạn ăn uống mất kiểm soát hôm sau, nên càng ít càng tốt.
+
+## Kết hợp tập luyện để giảm mỡ, giữ cơ
+
+Thực đơn giúp tạo thâm hụt calo, còn tập luyện giúp **giữ cơ** để cơ thể săn chắc chứ không chỉ "nhỏ đi". Gợi ý cho người mới:
+
+- **Tập tạ hoặc bài tập kháng lực 3–4 buổi/tuần**: squat, hít đất, kéo xà hoặc kéo tạ, đẩy vai, plank.
+- **Đi bộ 7.000–10.000 bước/ngày**: cách đơn giản để tăng tiêu hao mà không quá mệt.
+- **Cardio 2–3 buổi/tuần** như đạp xe, chạy bộ nhẹ, nhảy dây nếu thời gian cho phép.
+- **Ngủ 7–8 tiếng**: ngủ ít dễ làm tăng cảm giác thèm ăn.
+
+Nếu bạn có bệnh lý như tiểu đường, gout, tim mạch, huyết áp, hoặc đang chấn thương, hãy hỏi ý kiến bác sĩ trước khi thay đổi chế độ ăn và tập luyện.
+
+## Câu hỏi thường gặp về thực đơn giảm cân cho nam
+
+**Nam giới giảm cân có cần bỏ cơm không?**
+Không cần. Cơm là nguồn năng lượng quen thuộc, giúp bạn có sức tập. Quan trọng là lượng cơm vừa phải và tổng calo trong ngày, không phải bỏ hẳn một món.
+
+**Một ngày nam giới nên ăn bao nhiêu calo để giảm cân?**
+Phụ thuộc vào cơ thể và mức vận động. Với nhiều người nam văn phòng, mức khoảng 1.800–2.100 kcal là điểm khởi đầu hợp lý, sau đó điều chỉnh theo kết quả cân và vòng bụng mỗi 2 tuần.
+
+**Có cần uống whey khi giảm cân không?**
+Không bắt buộc. Nếu ăn đủ đạm từ thịt, cá, trứng, sữa, đậu hũ thì không cần. Whey chỉ là cách tiện lợi khi bạn bận và khó ăn đủ đạm.
+
+**Bao lâu thì thấy bụng nhỏ lại?**
+Thường sau khoảng 3–4 tuần ăn đúng và tập đều, bạn sẽ thấy vòng bụng thay đổi. Tốc độ mỗi người khác nhau, không có cách giảm mỡ bụng "thần tốc" an toàn.
+
+## Kết luận
+
+Một **thực đơn giảm cân cho nam** hiệu quả là thực đơn bạn duy trì được: vẫn ăn cơm nhà, đủ đạm, nhiều rau, bớt dầu mỡ và bia rượu, kết hợp tập kháng lực và vận động hằng ngày. Hãy bắt đầu với khung khoảng 1.800–2.100 kcal, theo dõi cân nặng và vòng bụng, rồi điều chỉnh dần.
+
+Mỗi người có cơ thể, công việc và lịch sinh hoạt khác nhau, nên thực đơn chung chỉ là điểm khởi đầu. Nếu bạn muốn có **thực đơn và giáo án riêng** phù hợp với chính mình, hãy nhận khám cơ thể miễn phí để **Coach Tuấn Đạt theo sát qua Zalo** mỗi ngày và giúp bạn giảm mỡ, giữ cơ một cách bền vững.`,
+  },
 ].map((p, i) => ({
   id: `seed-${i + 1}`,
   seed: true,
